@@ -51,6 +51,20 @@ def cmd_verify(args: argparse.Namespace) -> int:
     return subprocess.call(cmd)
 
 
+def cmd_handover(args: argparse.Namespace) -> int:
+    if args.test:
+        cmd = [sys.executable, str(WORKSPACE / "scripts" / "test_handover.py"), "-v"]
+    elif args.verify:
+        cmd = [sys.executable, str(WORKSPACE / "scripts" / "verify_handover.py")]
+        if args.json:
+            cmd += ["--json"]
+        if args.out:
+            cmd += ["--out", args.out]
+    else:
+        cmd = [sys.executable, str(WORKSPACE / "scripts" / "handover_demo.py")]
+    return subprocess.call(cmd)
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="Archive Cooperative simulation and evidence builder")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -74,6 +88,14 @@ def main(argv: list[str] | None = None) -> int:
     v.add_argument("--json", action="store_true")
     v.add_argument("--out")
     v.set_defaults(func=cmd_verify)
+
+    h = sub.add_parser("handover", help="run the supplementary notary handover scenario, tests, or verifier")
+    h.add_argument("--demo", action="store_true", help="build and exercise the handover scenario (default)")
+    h.add_argument("--test", action="store_true", help="run handover unit tests")
+    h.add_argument("--verify", action="store_true", help="verify generated handover signatures and manifests")
+    h.add_argument("--json", action="store_true", help="with --verify, emit JSON")
+    h.add_argument("--out", help="with --verify, write JSON report")
+    h.set_defaults(func=cmd_handover)
 
     args = p.parse_args(argv)
     return args.func(args)

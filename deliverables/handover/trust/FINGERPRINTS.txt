@@ -1,0 +1,8 @@
+# Handover exercise public-key fingerprints
+# The real deployment must distribute these fingerprints out-of-band.
+
+5822b882807b308195f8551e0bc85e578392baa119009bd6ad2263860989a2c0  notary-office-2026.pub.pem  # notary-office-2026
+dd474551e4d038de86625edada2c24418a1dc0d3fd1fffbc5090b40e66d3709e  coop-handover-governance-2026.pub.pem  # coop-handover-governance-2026
+a222e5903c31dea8ab70618ac9e3669b3f5bd8426284e75e4271b2f481e32871  identity-controller-2026.pub.pem  # identity-controller-2026
+820afdcc7b1a1b191e5f47cab849b58d4ee4411f7fa93b742ed2c4e39e71ded1  transport-carrier-2026.pub.pem  # transport-carrier-2026
+ecf43047297a19da1dde2f127fd8a52b06f69846b8316071bd9811c8fb9b623c  owner-coop-custody-2026.pub.pem  # owner-coop-custody-2026

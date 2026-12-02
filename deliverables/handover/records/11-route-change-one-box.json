@@ -1,0 +1,20 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "transport-carrier-2026",
+  "data": {
+    "schema": "route-change-notice-data/1",
+    "type": "route-change-notice",
+    "notice_id": "RC-ROUTE-20261201-01",
+    "issued_at": "2026-12-01T12:00:00Z",
+    "effective_at": "2026-12-01T12:30:00Z",
+    "issued_by_key_id": "transport-carrier-2026",
+    "route_id": "ROUTE-COOP-SCHOOL-NOTARY-01",
+    "old_permit_id": "TP-NOTARY-2BOX-20261128",
+    "new_permit_id": "TP-NOTARY-1BOX-20261201",
+    "change": "route capacity changes from two sealed boxes per trip to one sealed box for the whole journey",
+    "en_route_regrouping_allowed_for_presealed_plans": false,
+    "counter_rule": "verify applicable immutable plan and actual receipts; mismatched capacity returns for reseal"
+  },
+  "signature_b64": "kpB4iYniD5tiGlb74In0vD0mi8hxySIrCE8t91Z5etuoEawH2M5OvocnxxO2e8S4/6KjHKYKMYo9mtcXP6kcCg=="
+}

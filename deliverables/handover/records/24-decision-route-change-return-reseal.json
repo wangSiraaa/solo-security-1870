@@ -1,0 +1,20 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "notary-office-2026",
+  "data": {
+    "decision": "return-for-reseal",
+    "code": "route-capacity-change-presealed-plan-not-applicable",
+    "route_change_at": "2026-12-01T12:00:00Z",
+    "counter_arrival_at": "2026-12-01T13:10:00Z",
+    "old_permit_id": "TP-NOTARY-2BOX-20261128",
+    "current_permit_id": "TP-NOTARY-1BOX-20261201",
+    "required_sealed_boxes": 2,
+    "current_capacity": 1,
+    "group_complete": true,
+    "no_regroup_en_route": true,
+    "no_counter_original_request": true,
+    "reason": "the immutable whole-group plan no longer fits the changed route; return the sealed plan for owner reseal/replan rather than breaking seals or merging forbidden pages"
+  },
+  "signature_b64": "uoVwhhjgid2Xk/FnSDcOkPDimmfTDx6Liar2eWAeEpzMna8z2kgOWXnqK1WmA06wr34vDHqpBQNzOolF7WbYAg=="
+}

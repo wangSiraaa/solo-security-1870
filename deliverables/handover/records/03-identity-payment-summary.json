@@ -1,0 +1,25 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "identity-controller-2026",
+  "data": {
+    "schema": "identity-release-grant-data/1",
+    "type": "identity-release-grant",
+    "identity_grant_id": "IDP-PAYEE-SUMMARY-2026-001",
+    "issued_at": "2026-12-01T12:40:00Z",
+    "effective_at": "2026-12-01T12:40:00Z",
+    "expires_at": null,
+    "controller_key_id": "identity-controller-2026",
+    "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+    "authorized_recipient": "notary-office-2026",
+    "subject_scope": [
+      "payment-party-identities"
+    ],
+    "granted_item_ids": [
+      "ITEM-YI-PAY-SUMMARY-001"
+    ],
+    "separate_from_page_grant": true,
+    "purpose": "notary joint opening and page classification check"
+  },
+  "signature_b64": "w1jneCH6HwkTFjLRyzxnrziCKoZezLwvVFWiM4yTlLNLHB9qTd4cR9PA2dSWG9A71O6/FDF1dC4XoyPKREo3Dw=="
+}

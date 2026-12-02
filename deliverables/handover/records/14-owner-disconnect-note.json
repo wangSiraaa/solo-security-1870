@@ -1,0 +1,14 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "owner-coop-custody-2026",
+  "data": {
+    "owner_id": "owner-coop-custody-2026",
+    "channel": "message-gateway",
+    "reachable": false,
+    "since": "2026-12-01T10:00:00Z",
+    "last_known_state": "pre-sealed plan and seals already handed to transport",
+    "counter_requires_owner_contact": false
+  },
+  "signature_b64": "jXCEEqSIaZDMc34XvnLgn7aQXcFLdlFMTxI2VUvxT1VEK5HHzKLnwSgVGhivF3HDj+VyhpUaXJLSRmxT6wvSDA=="
+}

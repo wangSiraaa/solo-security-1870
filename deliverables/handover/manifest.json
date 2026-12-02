@@ -1,0 +1,158 @@
+{
+  "schema": "archive-coop-manifest/1",
+  "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+  "title": "Supplementary opening-letter notary handover",
+  "claim": "handover-integrity",
+  "simulated": true,
+  "policy": "handover-policy.json",
+  "trust_dir": "trust",
+  "artifacts": [
+    {
+      "id": "handover-00-physical-item-registry",
+      "path": "records/00-physical-item-registry.json",
+      "required": true
+    },
+    {
+      "id": "handover-01-identity-roster",
+      "path": "records/01-identity-roster.json",
+      "required": true
+    },
+    {
+      "id": "handover-02-identity-payment-original",
+      "path": "records/02-identity-payment-original.json",
+      "required": true
+    },
+    {
+      "id": "handover-03-identity-payment-summary",
+      "path": "records/03-identity-payment-summary.json",
+      "required": true
+    },
+    {
+      "id": "handover-04-identity-late-addendum",
+      "path": "records/04-identity-late-addendum.json",
+      "required": true
+    },
+    {
+      "id": "handover-05-page-grant-initial-original",
+      "path": "records/05-page-grant-initial-original.json",
+      "required": true
+    },
+    {
+      "id": "handover-06-page-grant-summary-only",
+      "path": "records/06-page-grant-summary-only.json",
+      "required": true
+    },
+    {
+      "id": "handover-07-page-grant-late-addendum",
+      "path": "records/07-page-grant-late-addendum.json",
+      "required": true
+    },
+    {
+      "id": "handover-08-cobox-and-group-rules",
+      "path": "records/08-cobox-and-group-rules.json",
+      "required": true
+    },
+    {
+      "id": "handover-09-transport-permit-two-boxes",
+      "path": "records/09-transport-permit-two-boxes.json",
+      "required": true
+    },
+    {
+      "id": "handover-10-transport-permit-one-box",
+      "path": "records/10-transport-permit-one-box.json",
+      "required": true
+    },
+    {
+      "id": "handover-11-route-change-one-box",
+      "path": "records/11-route-change-one-box.json",
+      "required": true
+    },
+    {
+      "id": "handover-12-plan-dual-001-sealed",
+      "path": "records/12-plan-dual-001-sealed.json",
+      "required": true
+    },
+    {
+      "id": "handover-13-batch-dual-001-dispatched",
+      "path": "records/13-batch-dual-001-dispatched.json",
+      "required": true
+    },
+    {
+      "id": "handover-14-owner-disconnect-note",
+      "path": "records/14-owner-disconnect-note.json",
+      "required": true
+    },
+    {
+      "id": "handover-15-arrival-dual-a",
+      "path": "records/15-arrival-dual-a.json",
+      "required": true
+    },
+    {
+      "id": "handover-16-arrival-dual-b",
+      "path": "records/16-arrival-dual-b.json",
+      "required": true
+    },
+    {
+      "id": "handover-17-volume-dual-001-opened",
+      "path": "records/17-volume-dual-001-opened.json",
+      "required": true
+    },
+    {
+      "id": "handover-18-review-volume-dual-001-original-state",
+      "path": "records/18-review-volume-dual-001-original-state.json",
+      "required": true
+    },
+    {
+      "id": "handover-19-plan-summary-001",
+      "path": "records/19-plan-summary-001.json",
+      "required": true
+    },
+    {
+      "id": "handover-20-batch-summary-001",
+      "path": "records/20-batch-summary-001.json",
+      "required": true
+    },
+    {
+      "id": "handover-21-volume-summary-001",
+      "path": "records/21-volume-summary-001.json",
+      "required": true
+    },
+    {
+      "id": "handover-22-plan-change-dual-dispatched",
+      "path": "records/22-plan-change-dual-dispatched.json",
+      "required": true
+    },
+    {
+      "id": "handover-23-batch-change-dual",
+      "path": "records/23-batch-change-dual.json",
+      "required": true
+    },
+    {
+      "id": "handover-24-decision-route-change-return-reseal",
+      "path": "records/24-decision-route-change-return-reseal.json",
+      "required": true
+    },
+    {
+      "id": "handover-25-decision-onebox-old-dual-rejected",
+      "path": "records/25-decision-onebox-old-dual-rejected.json",
+      "required": true
+    },
+    {
+      "id": "handover-26-plan-future-late-addendum",
+      "path": "records/26-plan-future-late-addendum.json",
+      "required": true
+    },
+    {
+      "id": "handover-27-decision-late-grant-no-retroactive",
+      "path": "records/27-decision-late-grant-no-retroactive.json",
+      "required": true
+    },
+    {
+      "id": "handover-28-decision-old-receipt-reuse-rejected",
+      "path": "records/28-decision-old-receipt-reuse-rejected.json",
+      "required": true
+    }
+  ],
+  "business_rules_report": "handover-report.json",
+  "unit_tests": "../../scripts/test_handover.py"
+}

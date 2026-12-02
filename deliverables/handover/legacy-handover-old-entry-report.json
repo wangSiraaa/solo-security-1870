@@ -1,0 +1,248 @@
+{
+  "ok": true,
+  "summary": "VERIFIED: all supplied signatures, hashes, and declared relationships check.",
+  "bundle": "/workspace/deliverables/handover",
+  "reader_original": null,
+  "verifier_now": "2026-12-02T00:09:52.106479Z",
+  "earliest_admissible_anchor": {
+    "artifact_id": "handover-09-transport-permit-two-boxes",
+    "time": "2026-11-28T09:00:00Z",
+    "kind": "transport-permit",
+    "key_id": "notary-office-2026"
+  },
+  "break_at": null,
+  "failure_count": 0,
+  "failures": [],
+  "checks": [
+    {
+      "id": "bundle-shape",
+      "status": "pass",
+      "message": "manifest lists 29 artifacts and all required files are readable"
+    },
+    {
+      "id": "trust-anchor-fingerprint",
+      "status": "pass",
+      "message": "5 pinned public key(s) match anchors.json; the anchor file itself must still be distributed out of band"
+    },
+    {
+      "id": "original-not-supplied",
+      "status": "warn",
+      "message": "lightweight receipt only: no reader original was supplied, so digest cannot be bound to content"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "policy: valid Ed25519 signature by coop-handover-governance-2026",
+      "artifact_id": "policy",
+      "key_id": "coop-handover-governance-2026"
+    },
+    {
+      "id": "policy-signature",
+      "status": "pass",
+      "message": "policy signed by coop-handover-governance-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-00-physical-item-registry: valid Ed25519 signature by coop-handover-governance-2026",
+      "artifact_id": "handover-00-physical-item-registry",
+      "key_id": "coop-handover-governance-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-01-identity-roster: valid Ed25519 signature by identity-controller-2026",
+      "artifact_id": "handover-01-identity-roster",
+      "key_id": "identity-controller-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-02-identity-payment-original: valid Ed25519 signature by identity-controller-2026",
+      "artifact_id": "handover-02-identity-payment-original",
+      "key_id": "identity-controller-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-03-identity-payment-summary: valid Ed25519 signature by identity-controller-2026",
+      "artifact_id": "handover-03-identity-payment-summary",
+      "key_id": "identity-controller-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-04-identity-late-addendum: valid Ed25519 signature by identity-controller-2026",
+      "artifact_id": "handover-04-identity-late-addendum",
+      "key_id": "identity-controller-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-05-page-grant-initial-original: valid Ed25519 signature by coop-handover-governance-2026",
+      "artifact_id": "handover-05-page-grant-initial-original",
+      "key_id": "coop-handover-governance-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-06-page-grant-summary-only: valid Ed25519 signature by coop-handover-governance-2026",
+      "artifact_id": "handover-06-page-grant-summary-only",
+      "key_id": "coop-handover-governance-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-07-page-grant-late-addendum: valid Ed25519 signature by coop-handover-governance-2026",
+      "artifact_id": "handover-07-page-grant-late-addendum",
+      "key_id": "coop-handover-governance-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-08-cobox-and-group-rules: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-08-cobox-and-group-rules",
+      "key_id": "notary-office-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-09-transport-permit-two-boxes: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-09-transport-permit-two-boxes",
+      "key_id": "notary-office-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-10-transport-permit-one-box: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-10-transport-permit-one-box",
+      "key_id": "notary-office-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-11-route-change-one-box: valid Ed25519 signature by transport-carrier-2026",
+      "artifact_id": "handover-11-route-change-one-box",
+      "key_id": "transport-carrier-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-12-plan-dual-001-sealed: valid Ed25519 signature by owner-coop-custody-2026",
+      "artifact_id": "handover-12-plan-dual-001-sealed",
+      "key_id": "owner-coop-custody-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-13-batch-dual-001-dispatched: valid Ed25519 signature by transport-carrier-2026",
+      "artifact_id": "handover-13-batch-dual-001-dispatched",
+      "key_id": "transport-carrier-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-14-owner-disconnect-note: valid Ed25519 signature by owner-coop-custody-2026",
+      "artifact_id": "handover-14-owner-disconnect-note",
+      "key_id": "owner-coop-custody-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-15-arrival-dual-a: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-15-arrival-dual-a",
+      "key_id": "notary-office-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-16-arrival-dual-b: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-16-arrival-dual-b",
+      "key_id": "notary-office-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-17-volume-dual-001-opened: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-17-volume-dual-001-opened",
+      "key_id": "notary-office-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-18-review-volume-dual-001-original-state: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-18-review-volume-dual-001-original-state",
+      "key_id": "notary-office-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-19-plan-summary-001: valid Ed25519 signature by owner-coop-custody-2026",
+      "artifact_id": "handover-19-plan-summary-001",
+      "key_id": "owner-coop-custody-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-20-batch-summary-001: valid Ed25519 signature by transport-carrier-2026",
+      "artifact_id": "handover-20-batch-summary-001",
+      "key_id": "transport-carrier-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-21-volume-summary-001: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-21-volume-summary-001",
+      "key_id": "notary-office-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-22-plan-change-dual-dispatched: valid Ed25519 signature by owner-coop-custody-2026",
+      "artifact_id": "handover-22-plan-change-dual-dispatched",
+      "key_id": "owner-coop-custody-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-23-batch-change-dual: valid Ed25519 signature by transport-carrier-2026",
+      "artifact_id": "handover-23-batch-change-dual",
+      "key_id": "transport-carrier-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-24-decision-route-change-return-reseal: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-24-decision-route-change-return-reseal",
+      "key_id": "notary-office-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-25-decision-onebox-old-dual-rejected: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-25-decision-onebox-old-dual-rejected",
+      "key_id": "notary-office-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-26-plan-future-late-addendum: valid Ed25519 signature by owner-coop-custody-2026",
+      "artifact_id": "handover-26-plan-future-late-addendum",
+      "key_id": "owner-coop-custody-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-27-decision-late-grant-no-retroactive: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-27-decision-late-grant-no-retroactive",
+      "key_id": "notary-office-2026"
+    },
+    {
+      "id": "signature-valid",
+      "status": "pass",
+      "message": "handover-28-decision-old-receipt-reuse-rejected: valid Ed25519 signature by notary-office-2026",
+      "artifact_id": "handover-28-decision-old-receipt-reuse-rejected",
+      "key_id": "notary-office-2026"
+    }
+  ]
+}

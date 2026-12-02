@@ -1,0 +1,123 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "coop-handover-governance-2026",
+  "data": {
+    "schema": "physical-item-registry-data/1",
+    "type": "physical-item-registry",
+    "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+    "generated_at": "2026-12-02T00:09:51Z",
+    "rule": "same title and same page number are disambiguated by item_id, version_group and sha256",
+    "items": [
+      {
+        "item_id": "ITEM-JIA-ROSTER-001",
+        "title": "名册",
+        "same_name_group": "TITLE-名册",
+        "version_group": "OPENING-SUPP-P12",
+        "version": "jia-authorized",
+        "book_id": "OPENING-LETTER-2026",
+        "page_no": 12,
+        "physical_form": "paper-page",
+        "content_class": "roster",
+        "path": "fixtures/pages/roster-jia-001.txt",
+        "sha256": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+        "contains_identity": true,
+        "identity_scope": [
+          "roster-personal-names"
+        ]
+      },
+      {
+        "item_id": "ITEM-JIA-ROSTER-002",
+        "title": "名册",
+        "same_name_group": "TITLE-名册",
+        "version_group": "OTHER-BOX-ROSTER",
+        "version": "same-title-other-book",
+        "book_id": "OTHER-OPENING-LETTER",
+        "page_no": 3,
+        "physical_form": "paper-page",
+        "content_class": "roster",
+        "path": "fixtures/pages/roster-jia-002-same-title.txt",
+        "sha256": "4c37224e3bdd8701bc0eb66d5e8010495f6e73ddbfad51dac57888b768830f96",
+        "contains_identity": true,
+        "identity_scope": [
+          "roster-personal-names"
+        ]
+      },
+      {
+        "item_id": "ITEM-YI-PAY-ORIG-V1",
+        "title": "付款原单",
+        "same_name_group": "TITLE-付款原单",
+        "version_group": "OPENING-SUPP-P13-PAYMENT",
+        "version": "v1",
+        "book_id": "OPENING-LETTER-2026",
+        "page_no": 13,
+        "physical_form": "paper-page",
+        "content_class": "payment-original",
+        "path": "fixtures/pages/payment-yiyi-original-v1.txt",
+        "sha256": "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a",
+        "contains_identity": true,
+        "identity_scope": [
+          "payment-party-identities"
+        ]
+      },
+      {
+        "item_id": "ITEM-YI-PAY-ORIG-V2",
+        "title": "付款原单",
+        "same_name_group": "TITLE-付款原单",
+        "version_group": "OPENING-SUPP-P13-PAYMENT",
+        "version": "v2",
+        "book_id": "OPENING-LETTER-2026",
+        "page_no": 13,
+        "physical_form": "paper-page",
+        "content_class": "payment-original",
+        "path": "fixtures/pages/payment-yiyi-original-v2.txt",
+        "sha256": "ff1620cce7f2797595b0122243378cbd0cf0f9a2a345de29c3158dceb57c4ca8",
+        "contains_identity": true,
+        "identity_scope": [
+          "payment-party-identities"
+        ]
+      },
+      {
+        "item_id": "ITEM-YI-PAY-SUMMARY-001",
+        "title": "付款摘要",
+        "same_name_group": "TITLE-付款摘要",
+        "version_group": "SUMMARY-FROM-P13-V1",
+        "version": "retypeset-2026-12-01",
+        "book_id": "OPENING-LETTER-2026",
+        "page_no": "S-13",
+        "physical_form": "retypeset-summary",
+        "content_class": "payment-summary",
+        "path": "fixtures/pages/payment-yiyi-summary-approved.txt",
+        "sha256": "ffbbcc993e4ab20d17477b1963b7ea9bb0e6579f476a52f0950202450ac5aeec",
+        "contains_identity": true,
+        "identity_scope": [
+          "payment-party-identities"
+        ],
+        "derivation": {
+          "summary_id": "SUM-YI-PAY-2026-001",
+          "source_book_id": "OPENING-LETTER-2026",
+          "source_page_no": 13,
+          "source_item_id": "ITEM-YI-PAY-ORIG-V1",
+          "source_sha256": "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a",
+          "transform": "retypeset-summary"
+        }
+      },
+      {
+        "item_id": "ITEM-LATE-ADDENDUM-003",
+        "title": "增补许可第三页",
+        "same_name_group": "TITLE-增补页",
+        "version_group": "LATE-ADDENDUM",
+        "version": "late-2026-12-01",
+        "book_id": "OPENING-LETTER-2026-SUPP",
+        "page_no": 3,
+        "physical_form": "paper-page",
+        "content_class": "addendum-page",
+        "path": "fixtures/pages/late-addendum-003.txt",
+        "sha256": "eed5775f2b9446901c465ca911d1b4e278bdf561446c0d5ec286114bcd5ba80b",
+        "contains_identity": false,
+        "identity_scope": []
+      }
+    ]
+  },
+  "signature_b64": "3AHVUZO+ItFFT2Htc5Cybp3gLj8ZdWoMRypje2eCayhNCKV9he3wqierFlTnWxJoc8uTBmLoi+R4QNZxIiamAg=="
+}

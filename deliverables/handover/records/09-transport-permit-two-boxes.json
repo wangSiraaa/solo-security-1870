@@ -1,0 +1,23 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "notary-office-2026",
+  "data": {
+    "schema": "transport-permit-data/1",
+    "type": "transport-permit",
+    "permit_id": "TP-NOTARY-2BOX-20261128",
+    "issued_at": "2026-11-28T09:00:00Z",
+    "effective_at": "2026-11-28T09:00:00Z",
+    "issuer_key_id": "notary-office-2026",
+    "route_id": "ROUTE-COOP-SCHOOL-NOTARY-01",
+    "trips_allowed": 1,
+    "max_sealed_boxes_per_trip": 2,
+    "available_cells": [
+      "CELL-TRANSPORT-01",
+      "CELL-TRANSPORT-02"
+    ],
+    "box_spec": "NOTARY-BOX-SPEC-A-2026-11",
+    "applies_to": "handovers sealed under this published specification"
+  },
+  "signature_b64": "p/Icr73JLKbqrfdKqJ7dhPhMEZ1c4sTkMbhuA10JxOIIJm/MXtcZUQTTuX6pT38AhGo6zD0Xx2198WORxK7mDw=="
+}

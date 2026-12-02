@@ -1,0 +1,50 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "notary-office-2026",
+  "data": {
+    "schema": "notary-cobox-policy-data/1",
+    "type": "transport-cobox-policy",
+    "policy_id": "COBOX-NOTARY-2026-11",
+    "issued_at": "2026-11-28T09:05:00Z",
+    "issuer_key_id": "notary-office-2026",
+    "notary_batch_domain": "independent-notary-transport-batches",
+    "forbidden_class_pairs": [
+      [
+        "roster",
+        "payment-original"
+      ],
+      [
+        "roster",
+        "payment-summary"
+      ]
+    ],
+    "forbidden_item_pairs": [],
+    "group_rules": [
+      {
+        "group_id": "GROUP-JIA-YI-JOINT",
+        "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+        "logical_page_ids": [
+          "JIA-ROSTER",
+          "YI-PAYMENT"
+        ],
+        "split_transport_allowed": true,
+        "co_box_allowed": false,
+        "arrival_rule": "all required box seals arrive and remain intact",
+        "opening_rule": "register opening only after complete group in one notary session"
+      },
+      {
+        "group_id": "GROUP-LATE-ADDENDUM",
+        "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+        "logical_page_ids": [
+          "LATE-ADDENDUM"
+        ],
+        "split_transport_allowed": false,
+        "co_box_allowed": true,
+        "arrival_rule": "single sealed addendum packet",
+        "opening_rule": "open as a future new handover only"
+      }
+    ]
+  },
+  "signature_b64": "jCpvJ/AVmeACzn+5hh90xypCL5blz9XdvLe9Dr3f4s51kKLVdzf22GcssZiqnPs9FKprPdxfnOdxSZ3pAPQHAQ=="
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "notary-office-2026",
+  "data": {
+    "decision_id": "DEC-REQ-OLD-RECEIPT-20261201-001",
+    "request_id": "REQ-OLD-RECEIPT-20261201-001",
+    "requested_at": "2026-12-01T16:30:00Z",
+    "presenter_id": "PERSON-ZHAO-99",
+    "old_receipt_id": "RCP-CPN-PLAN-DUAL-001-01",
+    "result": "rejected",
+    "code": "old-receipt-replay-or-reuse",
+    "reasons": [
+      "receipt-is-a-custody-event-record-not-a-new-transport-authorization",
+      "same-seal-deliveries-are-idempotent-and-are-not-counted-again",
+      "old-permission-state-cannot-authorize-a-new-handover",
+      "receipt-already-settled-by-ARR-SEAL-PLAN-DUAL-001-01",
+      "linked-to-filed-volume-VOL-DUAL-001",
+      "presenter-PERSON-ZHAO-99-is-not-authorized-courier-COURIER-CHEN-07"
+    ],
+    "linked": {
+      "batch_id": "BATCH-DUAL-001",
+      "plan_id": "PLAN-DUAL-001",
+      "box_seal_id": "SEAL-PLAN-DUAL-001-01",
+      "coupon_id": "CPN-PLAN-DUAL-001-01",
+      "arrival_id": "ARR-SEAL-PLAN-DUAL-001-01",
+      "volume_id": "VOL-DUAL-001",
+      "coupon_state": "filed"
+    },
+    "no_new_batch": true,
+    "no_new_seal_count": true,
+    "no_volume_created": true
+  },
+  "signature_b64": "0birK7T8IVwjSzXd8gCR1cX4dBhKYsV6VAvi8PrCbCkpiwt3WFWr135/G2c/+YvHYEwv+r8lpLWNz6/pYmt8BQ=="
+}

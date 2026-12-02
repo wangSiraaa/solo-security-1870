@@ -1,0 +1,419 @@
+{
+  "schema": "handover-record-manifest/1",
+  "generated_at": "2026-12-02T00:09:51Z",
+  "record_dir": "records",
+  "records": [
+    {
+      "name": "00-physical-item-registry",
+      "file": "00-physical-item-registry.json",
+      "key_id": "coop-handover-governance-2026",
+      "sha256": "12019ba6ed6d5f796fa53c1a53b8344de9d7aaafc85e8318e4dc1be3a03be51a"
+    },
+    {
+      "name": "01-identity-roster",
+      "file": "01-identity-roster.json",
+      "key_id": "identity-controller-2026",
+      "sha256": "91e11320dafd0345d8fdb326f50fe20ec0fefed2e00427db9926eb7fb8e91204"
+    },
+    {
+      "name": "02-identity-payment-original",
+      "file": "02-identity-payment-original.json",
+      "key_id": "identity-controller-2026",
+      "sha256": "c496f00f336e6e5dc3ddbad481bde1fdec4eb2c906d0088b6aa34e7540b2e725"
+    },
+    {
+      "name": "03-identity-payment-summary",
+      "file": "03-identity-payment-summary.json",
+      "key_id": "identity-controller-2026",
+      "sha256": "efb8a601c1c5c23404df56bf365dff6447823e79da53f73c8cd8fe7ec4c35637"
+    },
+    {
+      "name": "04-identity-late-addendum",
+      "file": "04-identity-late-addendum.json",
+      "key_id": "identity-controller-2026",
+      "sha256": "79077a3a6aaa8484be57dcc137dfc32a03bc557cf9f6fcd38d8cde2de812f6a2"
+    },
+    {
+      "name": "05-page-grant-initial-original",
+      "file": "05-page-grant-initial-original.json",
+      "key_id": "coop-handover-governance-2026",
+      "sha256": "eedbabdf9ea551938b3b16180b330f679442f748a3ea7f70f37e4c7b2091c9e3"
+    },
+    {
+      "name": "06-page-grant-summary-only",
+      "file": "06-page-grant-summary-only.json",
+      "key_id": "coop-handover-governance-2026",
+      "sha256": "92d8c17bde6b675dd0f51eef267973cf730a911a7988d902b906d26b8a31889c"
+    },
+    {
+      "name": "07-page-grant-late-addendum",
+      "file": "07-page-grant-late-addendum.json",
+      "key_id": "coop-handover-governance-2026",
+      "sha256": "4c11c3decc96700ea64e67e6365cb6e4718d4fb4741b49a576dec3d055989b25"
+    },
+    {
+      "name": "08-cobox-and-group-rules",
+      "file": "08-cobox-and-group-rules.json",
+      "key_id": "notary-office-2026",
+      "sha256": "0146d9741755731d300d3672b61efb0a86d42fe4e5c36788139dd583dc7b28aa"
+    },
+    {
+      "name": "09-transport-permit-two-boxes",
+      "file": "09-transport-permit-two-boxes.json",
+      "key_id": "notary-office-2026",
+      "sha256": "ea3f23f528c380c1274c1c3baf1e0e90c91372eaf09e7981751bac5c51762b6b"
+    },
+    {
+      "name": "10-transport-permit-one-box",
+      "file": "10-transport-permit-one-box.json",
+      "key_id": "notary-office-2026",
+      "sha256": "bc0fc8bcfa3ebc4a385b57fcf39292e06bf629d38e76887ccb20822450baecbd"
+    },
+    {
+      "name": "11-route-change-one-box",
+      "file": "11-route-change-one-box.json",
+      "key_id": "transport-carrier-2026",
+      "sha256": "a57d2a9fdc2712fb5244eeaa62cfecd40222ae7e41ae5a4736844cb943cb3950"
+    },
+    {
+      "name": "12-plan-dual-001-sealed",
+      "file": "12-plan-dual-001-sealed.json",
+      "key_id": "owner-coop-custody-2026",
+      "sha256": "872ae97045eebf24c7ab6b189fafc03f819c5c7def4614b7ef4d2b075e413d9b"
+    },
+    {
+      "name": "13-batch-dual-001-dispatched",
+      "file": "13-batch-dual-001-dispatched.json",
+      "key_id": "transport-carrier-2026",
+      "sha256": "4b0a88074f293dc6ef0df23c6bd464b8ad5e4835a6b9d6f89c8586d450227f8c"
+    },
+    {
+      "name": "14-owner-disconnect-note",
+      "file": "14-owner-disconnect-note.json",
+      "key_id": "owner-coop-custody-2026",
+      "sha256": "bc4b17023cc0cf0cd0816ffa81e9a437d0aa54e9615e7fa842113afdc564c5cb"
+    },
+    {
+      "name": "15-arrival-dual-a",
+      "file": "15-arrival-dual-a.json",
+      "key_id": "notary-office-2026",
+      "sha256": "bc20086aa5b7ca9576d0780ae4b498ec01eb00502b237dfd74556dbebc93081b"
+    },
+    {
+      "name": "16-arrival-dual-b",
+      "file": "16-arrival-dual-b.json",
+      "key_id": "notary-office-2026",
+      "sha256": "de74704d2bc18493467855d90cf977144e001f99c4979821486ab0f891403071"
+    },
+    {
+      "name": "17-volume-dual-001-opened",
+      "file": "17-volume-dual-001-opened.json",
+      "key_id": "notary-office-2026",
+      "sha256": "7210b64731fe3c9bfdbddfe6622b2a051c226a914c2048d2e1273f0123648e90"
+    },
+    {
+      "name": "18-review-volume-dual-001-original-state",
+      "file": "18-review-volume-dual-001-original-state.json",
+      "key_id": "notary-office-2026",
+      "sha256": "f16475d1042b79e3b483ba99e8a8ee9c5495849c6f4cf55a59347eac566b3e40"
+    },
+    {
+      "name": "19-plan-summary-001",
+      "file": "19-plan-summary-001.json",
+      "key_id": "owner-coop-custody-2026",
+      "sha256": "ba3b0a7f81efe10959488eeac22209d859a6c41e2d786e41f9eb1c44a866972f"
+    },
+    {
+      "name": "20-batch-summary-001",
+      "file": "20-batch-summary-001.json",
+      "key_id": "transport-carrier-2026",
+      "sha256": "0fe9d0bf64f6f2458d36883cea48464a24c9f8c45a4991e0fa55490840a3920b"
+    },
+    {
+      "name": "21-volume-summary-001",
+      "file": "21-volume-summary-001.json",
+      "key_id": "notary-office-2026",
+      "sha256": "0bb430450425da6667e97499f219cf265da92765395950e35d316ce134282009"
+    },
+    {
+      "name": "22-plan-change-dual-dispatched",
+      "file": "22-plan-change-dual-dispatched.json",
+      "key_id": "owner-coop-custody-2026",
+      "sha256": "15d5bd119fcce40b4625f3662a5a8f7949c3d0e92d21372b3c8ba800703503bf"
+    },
+    {
+      "name": "23-batch-change-dual",
+      "file": "23-batch-change-dual.json",
+      "key_id": "transport-carrier-2026",
+      "sha256": "de5822b87c222233e335718a6d9e46c77f867d0bed211c6697e7c2790f5f6b36"
+    },
+    {
+      "name": "24-decision-route-change-return-reseal",
+      "file": "24-decision-route-change-return-reseal.json",
+      "key_id": "notary-office-2026",
+      "sha256": "2fd4771259f29afafd813469a34b12457eeef49dbe26846be04ed80adae79eff"
+    },
+    {
+      "name": "25-decision-onebox-old-dual-rejected",
+      "file": "25-decision-onebox-old-dual-rejected.json",
+      "key_id": "notary-office-2026",
+      "sha256": "10a81ac8669d7aad335759485123c827f4cbff1a4781c1d4f3501aec035ba8fa"
+    },
+    {
+      "name": "26-plan-future-late-addendum",
+      "file": "26-plan-future-late-addendum.json",
+      "key_id": "owner-coop-custody-2026",
+      "sha256": "f4cc63c0ea3f4752a823d21d2a34a154cdda6a2bdf465e6e4fe488fef3e689a5"
+    },
+    {
+      "name": "27-decision-late-grant-no-retroactive",
+      "file": "27-decision-late-grant-no-retroactive.json",
+      "key_id": "notary-office-2026",
+      "sha256": "fa55e6c1d9d0dd949d96c278f7402481686393233b5d885925a37bcfd7e00878"
+    },
+    {
+      "name": "28-decision-old-receipt-reuse-rejected",
+      "file": "28-decision-old-receipt-reuse-rejected.json",
+      "key_id": "notary-office-2026",
+      "sha256": "a8f15598deeb4b0d58229eb0d1d05d0dd60be8117047238131c18e76b9458c4f"
+    }
+  ],
+  "signature_verification": {
+    "record_count": 29,
+    "all_signatures_valid": true,
+    "results": [
+      {
+        "path": "/workspace/deliverables/handover/records/00-physical-item-registry.json",
+        "file_name": "00-physical-item-registry.json",
+        "key_id": "coop-handover-governance-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "12019ba6ed6d5f796fa53c1a53b8344de9d7aaafc85e8318e4dc1be3a03be51a"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/01-identity-roster.json",
+        "file_name": "01-identity-roster.json",
+        "key_id": "identity-controller-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "91e11320dafd0345d8fdb326f50fe20ec0fefed2e00427db9926eb7fb8e91204"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/02-identity-payment-original.json",
+        "file_name": "02-identity-payment-original.json",
+        "key_id": "identity-controller-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "c496f00f336e6e5dc3ddbad481bde1fdec4eb2c906d0088b6aa34e7540b2e725"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/03-identity-payment-summary.json",
+        "file_name": "03-identity-payment-summary.json",
+        "key_id": "identity-controller-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "efb8a601c1c5c23404df56bf365dff6447823e79da53f73c8cd8fe7ec4c35637"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/04-identity-late-addendum.json",
+        "file_name": "04-identity-late-addendum.json",
+        "key_id": "identity-controller-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "79077a3a6aaa8484be57dcc137dfc32a03bc557cf9f6fcd38d8cde2de812f6a2"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/05-page-grant-initial-original.json",
+        "file_name": "05-page-grant-initial-original.json",
+        "key_id": "coop-handover-governance-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "eedbabdf9ea551938b3b16180b330f679442f748a3ea7f70f37e4c7b2091c9e3"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/06-page-grant-summary-only.json",
+        "file_name": "06-page-grant-summary-only.json",
+        "key_id": "coop-handover-governance-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "92d8c17bde6b675dd0f51eef267973cf730a911a7988d902b906d26b8a31889c"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/07-page-grant-late-addendum.json",
+        "file_name": "07-page-grant-late-addendum.json",
+        "key_id": "coop-handover-governance-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "4c11c3decc96700ea64e67e6365cb6e4718d4fb4741b49a576dec3d055989b25"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/08-cobox-and-group-rules.json",
+        "file_name": "08-cobox-and-group-rules.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "0146d9741755731d300d3672b61efb0a86d42fe4e5c36788139dd583dc7b28aa"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/09-transport-permit-two-boxes.json",
+        "file_name": "09-transport-permit-two-boxes.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "ea3f23f528c380c1274c1c3baf1e0e90c91372eaf09e7981751bac5c51762b6b"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/10-transport-permit-one-box.json",
+        "file_name": "10-transport-permit-one-box.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "bc0fc8bcfa3ebc4a385b57fcf39292e06bf629d38e76887ccb20822450baecbd"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/11-route-change-one-box.json",
+        "file_name": "11-route-change-one-box.json",
+        "key_id": "transport-carrier-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "a57d2a9fdc2712fb5244eeaa62cfecd40222ae7e41ae5a4736844cb943cb3950"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/12-plan-dual-001-sealed.json",
+        "file_name": "12-plan-dual-001-sealed.json",
+        "key_id": "owner-coop-custody-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "872ae97045eebf24c7ab6b189fafc03f819c5c7def4614b7ef4d2b075e413d9b"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/13-batch-dual-001-dispatched.json",
+        "file_name": "13-batch-dual-001-dispatched.json",
+        "key_id": "transport-carrier-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "4b0a88074f293dc6ef0df23c6bd464b8ad5e4835a6b9d6f89c8586d450227f8c"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/14-owner-disconnect-note.json",
+        "file_name": "14-owner-disconnect-note.json",
+        "key_id": "owner-coop-custody-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "bc4b17023cc0cf0cd0816ffa81e9a437d0aa54e9615e7fa842113afdc564c5cb"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/15-arrival-dual-a.json",
+        "file_name": "15-arrival-dual-a.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "bc20086aa5b7ca9576d0780ae4b498ec01eb00502b237dfd74556dbebc93081b"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/16-arrival-dual-b.json",
+        "file_name": "16-arrival-dual-b.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "de74704d2bc18493467855d90cf977144e001f99c4979821486ab0f891403071"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/17-volume-dual-001-opened.json",
+        "file_name": "17-volume-dual-001-opened.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "7210b64731fe3c9bfdbddfe6622b2a051c226a914c2048d2e1273f0123648e90"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/18-review-volume-dual-001-original-state.json",
+        "file_name": "18-review-volume-dual-001-original-state.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "f16475d1042b79e3b483ba99e8a8ee9c5495849c6f4cf55a59347eac566b3e40"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/19-plan-summary-001.json",
+        "file_name": "19-plan-summary-001.json",
+        "key_id": "owner-coop-custody-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "ba3b0a7f81efe10959488eeac22209d859a6c41e2d786e41f9eb1c44a866972f"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/20-batch-summary-001.json",
+        "file_name": "20-batch-summary-001.json",
+        "key_id": "transport-carrier-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "0fe9d0bf64f6f2458d36883cea48464a24c9f8c45a4991e0fa55490840a3920b"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/21-volume-summary-001.json",
+        "file_name": "21-volume-summary-001.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "0bb430450425da6667e97499f219cf265da92765395950e35d316ce134282009"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/22-plan-change-dual-dispatched.json",
+        "file_name": "22-plan-change-dual-dispatched.json",
+        "key_id": "owner-coop-custody-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "15d5bd119fcce40b4625f3662a5a8f7949c3d0e92d21372b3c8ba800703503bf"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/23-batch-change-dual.json",
+        "file_name": "23-batch-change-dual.json",
+        "key_id": "transport-carrier-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "de5822b87c222233e335718a6d9e46c77f867d0bed211c6697e7c2790f5f6b36"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/24-decision-route-change-return-reseal.json",
+        "file_name": "24-decision-route-change-return-reseal.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "2fd4771259f29afafd813469a34b12457eeef49dbe26846be04ed80adae79eff"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/25-decision-onebox-old-dual-rejected.json",
+        "file_name": "25-decision-onebox-old-dual-rejected.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "10a81ac8669d7aad335759485123c827f4cbff1a4781c1d4f3501aec035ba8fa"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/26-plan-future-late-addendum.json",
+        "file_name": "26-plan-future-late-addendum.json",
+        "key_id": "owner-coop-custody-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "f4cc63c0ea3f4752a823d21d2a34a154cdda6a2bdf465e6e4fe488fef3e689a5"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/27-decision-late-grant-no-retroactive.json",
+        "file_name": "27-decision-late-grant-no-retroactive.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "fa55e6c1d9d0dd949d96c278f7402481686393233b5d885925a37bcfd7e00878"
+      },
+      {
+        "path": "/workspace/deliverables/handover/records/28-decision-old-receipt-reuse-rejected.json",
+        "file_name": "28-decision-old-receipt-reuse-rejected.json",
+        "key_id": "notary-office-2026",
+        "ok": true,
+        "message": "Ed25519 signature valid",
+        "envelope_sha256": "a8f15598deeb4b0d58229eb0d1d05d0dd60be8117047238131c18e76b9458c4f"
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "notary-office-2026",
+  "data": {
+    "schema": "notary-opening-volume/1",
+    "volume_id": "VOL-DUAL-001",
+    "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+    "group_id": "GROUP-JIA-YI-JOINT",
+    "plan_id": "PLAN-DUAL-001",
+    "opened_at": "2026-12-01T11:00:00Z",
+    "opened_by": "notary-office-2026",
+    "status": "opened-and-signed",
+    "strategy": "owner-presealed-whole-group",
+    "permission_snapshot": {
+      "page_grant_id": "PG-OPENING-SUPP-INITIAL-20261129",
+      "identity_grant_ids": [
+        "IDP-ROSTER-2026-001",
+        "IDP-PAYMENT-ORIG-2026-001"
+      ],
+      "cobox_policy_id": "COBOX-NOTARY-2026-11",
+      "transport_permit_id": "TP-NOTARY-2BOX-20261128",
+      "digests": {
+        "page_grant": {
+          "grant_id": "PG-OPENING-SUPP-INITIAL-20261129",
+          "sha256": "282273e1dc5c75eb383b455583f9d57acd8a51fc0084f39367e24e8a782f9e90"
+        },
+        "identity_grants": [
+          {
+            "identity_grant_id": "IDP-ROSTER-2026-001",
+            "sha256": "a5b9c26ef2d60d6df28ce6fc0a5f2255b002e8d3455b9bd42610fb6dcc8a9ba3"
+          },
+          {
+            "identity_grant_id": "IDP-PAYMENT-ORIG-2026-001",
+            "sha256": "ce83c65e2044e0c661a2b3edb55ef0cee638b9abac59917b71e989ebd66cc8d6"
+          }
+        ],
+        "cobox_policy": {
+          "policy_id": "COBOX-NOTARY-2026-11",
+          "sha256": "0c695f21089c59e6a1b5d9c9bc68e4faa42a52baea31e860c0ca1baa535a066f"
+        },
+        "transport_permit": {
+          "permit_id": "TP-NOTARY-2BOX-20261128",
+          "sha256": "d791b504d5164880140ba089d4ec118bc4423d9a6e49c36dbb896d6065b5b907"
+        },
+        "physical_item_digests": {
+          "ITEM-JIA-ROSTER-001": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+          "ITEM-YI-PAY-ORIG-V1": "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a"
+        }
+      }
+    },
+    "transport_snapshot": {
+      "permit_id": "TP-NOTARY-2BOX-20261128",
+      "route_id": "ROUTE-COOP-SCHOOL-NOTARY-01",
+      "trips_allowed": 1,
+      "max_sealed_boxes_per_trip": 2,
+      "available_cells": [
+        "CELL-TRANSPORT-01",
+        "CELL-TRANSPORT-02"
+      ]
+    },
+    "boxes": [
+      {
+        "box_id": "BOX-PLAN-DUAL-001-01",
+        "seal_id": "SEAL-PLAN-DUAL-001-01",
+        "seal_number": "SL-AF443CEA22C03A0E",
+        "receipt_coupon_id": "CPN-PLAN-DUAL-001-01",
+        "receipt_id": "RCP-CPN-PLAN-DUAL-001-01",
+        "arrival_id": "ARR-SEAL-PLAN-DUAL-001-01",
+        "arrived_at": "2026-12-01T10:20:00Z",
+        "seal_intact": true,
+        "contents": [
+          {
+            "content_id": "ITEM-JIA-ROSTER-001",
+            "logical_page_id": "JIA-ROSTER",
+            "title": "名册",
+            "physical_form": "paper-page",
+            "content_class": "roster",
+            "version": "jia-authorized",
+            "book_id": "OPENING-LETTER-2026",
+            "page_no": 12,
+            "sha256": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+            "grant_id": null,
+            "authorization_id": "AUTH-JIA-001",
+            "identity_grant_id": "IDP-ROSTER-2026-001"
+          }
+        ]
+      },
+      {
+        "box_id": "BOX-PLAN-DUAL-001-02",
+        "seal_id": "SEAL-PLAN-DUAL-001-02",
+        "seal_number": "SL-F0119B9DD1FAFC2F",
+        "receipt_coupon_id": "CPN-PLAN-DUAL-001-02",
+        "receipt_id": "RCP-CPN-PLAN-DUAL-001-02",
+        "arrival_id": "ARR-SEAL-PLAN-DUAL-001-02",
+        "arrived_at": "2026-12-01T10:45:00Z",
+        "seal_intact": true,
+        "contents": [
+          {
+            "content_id": "ITEM-YI-PAY-ORIG-V1",
+            "logical_page_id": "YI-PAYMENT",
+            "title": "付款原单",
+            "physical_form": "paper-page",
+            "content_class": "payment-original",
+            "version": "v1",
+            "book_id": "OPENING-LETTER-2026",
+            "page_no": 13,
+            "sha256": "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a",
+            "grant_id": null,
+            "authorization_id": "AUTH-YI-ORIG-001",
+            "identity_grant_id": "IDP-PAYMENT-ORIG-2026-001"
+          }
+        ]
+      }
+    ],
+    "actual_pages": [
+      {
+        "item_id": "ITEM-JIA-ROSTER-001",
+        "title": "名册",
+        "content_class": "roster",
+        "sha256": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+        "deliverable_kind": "original-page",
+        "identity_grant_id": "IDP-ROSTER-2026-001"
+      },
+      {
+        "item_id": "ITEM-YI-PAY-ORIG-V1",
+        "title": "付款原单",
+        "content_class": "payment-original",
+        "sha256": "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a",
+        "deliverable_kind": "original-page",
+        "identity_grant_id": "IDP-PAYMENT-ORIG-2026-001"
+      }
+    ],
+    "opening_rule": "register opening only after complete group in one notary session",
+    "review_state": "frozen-at-original-issuance",
+    "unique_seal_count": 2
+  },
+  "signature_b64": "c2/JhE0RnWf1UeJ1qvIrloMThZ6w84QUyTr36UkgO9XiRp4cQFOBEgdEYLUvQpLqqEXQkMQFoodqYFxljL2BBw=="
+}

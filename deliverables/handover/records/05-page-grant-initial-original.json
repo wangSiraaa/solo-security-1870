@@ -1,0 +1,36 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "coop-handover-governance-2026",
+  "data": {
+    "schema": "page-release-grant-data/1",
+    "type": "page-release-grant",
+    "grant_id": "PG-OPENING-SUPP-INITIAL-20261129",
+    "issued_at": "2026-11-29T10:00:00Z",
+    "effective_at": "2026-11-29T10:00:00Z",
+    "issuer_key_id": "coop-handover-governance-2026",
+    "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+    "classification_rule": "exact physical item_id and sha256; same title or page number is not authorization",
+    "update_scope": "only handovers sealed after this grant's effective_at",
+    "note": "Baseline signing instrument authorizes the two exact original pages.",
+    "authorizations": [
+      {
+        "authorization_id": "AUTH-JIA-001",
+        "logical_page_id": "JIA-ROSTER",
+        "item_id": "ITEM-JIA-ROSTER-001",
+        "item_sha256": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+        "deliverable_kind": "original-page",
+        "identity_grant_id": "IDP-ROSTER-2026-001"
+      },
+      {
+        "authorization_id": "AUTH-YI-ORIG-001",
+        "logical_page_id": "YI-PAYMENT",
+        "item_id": "ITEM-YI-PAY-ORIG-V1",
+        "item_sha256": "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a",
+        "deliverable_kind": "original-page",
+        "identity_grant_id": "IDP-PAYMENT-ORIG-2026-001"
+      }
+    ]
+  },
+  "signature_b64": "nanYdxiSlRK1tRVLzkQFfYzD37OQsYfm/TxWHIrM9oEa2nLPg+g9LGUk229FSG6ovI4u6gnJ87qE1NNIyfx5Cg=="
+}

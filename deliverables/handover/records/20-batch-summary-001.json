@@ -1,0 +1,34 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "transport-carrier-2026",
+  "data": {
+    "batch_id": "BATCH-SUMMARY-001",
+    "plan_id": "PLAN-SUMMARY-001",
+    "dispatched_at": "2026-12-01T13:05:00Z",
+    "courier_id": "COURIER-CHEN-07",
+    "route_snapshot": {
+      "schema": "transport-permit-data/1",
+      "type": "transport-permit",
+      "permit_id": "TP-NOTARY-2BOX-20261128",
+      "issued_at": "2026-11-28T09:00:00Z",
+      "effective_at": "2026-11-28T09:00:00Z",
+      "issuer_key_id": "notary-office-2026",
+      "route_id": "ROUTE-COOP-SCHOOL-NOTARY-01",
+      "trips_allowed": 1,
+      "max_sealed_boxes_per_trip": 2,
+      "available_cells": [
+        "CELL-TRANSPORT-01",
+        "CELL-TRANSPORT-02"
+      ],
+      "box_spec": "NOTARY-BOX-SPEC-A-2026-11",
+      "applies_to": "handovers sealed under this published specification"
+    },
+    "box_seal_ids": [
+      "SEAL-PLAN-SUMMARY-001-01",
+      "SEAL-PLAN-SUMMARY-001-02"
+    ],
+    "status": "dispatched"
+  },
+  "signature_b64": "GllkwAhN7cuAJci3sc+ab5UvRcw7nOMIye2RHggBhkI4E7wd9O/xKAOswi8DXBCbKqRECCLO4HW9VM/pUvwhCw=="
+}

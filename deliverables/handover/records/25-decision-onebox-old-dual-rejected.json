@@ -1,0 +1,46 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "notary-office-2026",
+  "data": {
+    "schema": "plan-signing-rejection-data/1",
+    "decision_id": "DEC-ONEBOX-OLD-DUAL-001",
+    "requested_plan_shape": "old two-box dual plan",
+    "requested_at": "2026-12-01T13:20:00Z",
+    "result": "rejected",
+    "error": {
+      "code": "transport-capacity-exceeded",
+      "message": "plan needs another sealed box but permit allows 1 per trip",
+      "details": {
+        "max_sealed_boxes": 1,
+        "required_separation": [
+          {
+            "item_id": "ITEM-JIA-ROSTER-001",
+            "content_class": "roster"
+          },
+          {
+            "item_id": "ITEM-YI-PAY-ORIG-V1",
+            "content_class": "payment-original"
+          }
+        ],
+        "forbidden_compression_violations": [
+          {
+            "code": "forbidden-class-cobox",
+            "pair": [
+              "payment-original",
+              "roster"
+            ],
+            "left_item_id": "ITEM-JIA-ROSTER-001",
+            "right_item_id": "ITEM-YI-PAY-ORIG-V1",
+            "rule_id": "COBOX-NOTARY-2026-11"
+          }
+        ],
+        "remedy": "use a newer applicable transport specification or return/reseal; never merge forbidden pages"
+      }
+    },
+    "current_transport_permit_id": "TP-NOTARY-1BOX-20261201",
+    "page_permission_unchanged": "PG-OPENING-SUPP-INITIAL-20261129",
+    "rule": "do not sign old dual-box plan under one-trip/one-box transport; do not compress forbidden classes"
+  },
+  "signature_b64": "aCtlac0sBfHJUlLGYYtl0+C2I40ATM2eJVXgN3DLA3zBF5AKJAcH0pST528oWj7q6mutqG2JBxSZwnME0dpyDg=="
+}

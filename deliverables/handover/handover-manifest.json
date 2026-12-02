@@ -1,0 +1,9 @@
+{
+  "report": "handover-report.json",
+  "markdown": "HANDOVER_REPORT.md",
+  "trust_dir": "trust",
+  "fixtures_dir": "fixtures",
+  "records_dir": "records",
+  "record_count": 29,
+  "all_passed": true
+}

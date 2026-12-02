@@ -1,0 +1,17 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "notary-office-2026",
+  "data": {
+    "result": "rejected",
+    "code": "permission-update-not-retroactive",
+    "volume_id": "VOL-DUAL-001",
+    "late_grant_id": "PG-LATE-ADDENDUM-20261201-1500",
+    "rule": "updates apply only to handovers sealed after the update; filed volumes are reviewed under original issuance",
+    "volume_remains": "opened-and-signed",
+    "review_basis": "PG-OPENING-SUPP-INITIAL-20261129",
+    "plan_sealed_at": "2026-12-01T09:00:00Z",
+    "grant_effective_at": "2026-12-01T15:00:00Z"
+  },
+  "signature_b64": "yuKUawcM2lBeGXHjnxlbjTMcPOR/dQi6RT9RIciYgyxDdzWThU+lBYe+qx0AiaMrYg6kMKg2OrQowgRabZX5Dw=="
+}

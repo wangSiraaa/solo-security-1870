@@ -11,8 +11,8 @@
       "report": {
         "ok": true,
         "summary": "VERIFIED: exact reader bytes match the old receipt; original-time checks and a timely successor-witness bridge validate the complete witness history offline.",
-        "bundle": "/tmp/external-review-01-qixia-crosslibrary-happy-v_wbrg9o/qixia-crosslibrary",
-        "reader_original": "/tmp/external-review-01-qixia-crosslibrary-happy-v_wbrg9o/qixia-crosslibrary/originals/QIXIA-KAO-v3.txt",
+        "bundle": "/tmp/external-review-01-qixia-crosslibrary-happy-viyh0nrz/qixia-crosslibrary",
+        "reader_original": "/tmp/external-review-01-qixia-crosslibrary-happy-viyh0nrz/qixia-crosslibrary/originals/QIXIA-KAO-v3.txt",
         "verifier_now": "2026-11-27T09:00:00Z",
         "earliest_admissible_anchor": {
           "artifact_id": "crosscheck-2025",
@@ -119,8 +119,8 @@
       "report": {
         "ok": true,
         "summary": "VERIFIED: exact reader bytes match the old receipt; original-time checks and a timely successor-witness bridge validate the complete witness history offline.",
-        "bundle": "/tmp/external-review-01b-qixia-same-book-registry-closed-fs_0dilx/qixia-crosslibrary-registry-closed",
-        "reader_original": "/tmp/external-review-01b-qixia-same-book-registry-closed-fs_0dilx/qixia-crosslibrary-registry-closed/originals/QIXIA-KAO-v3.txt",
+        "bundle": "/tmp/external-review-01b-qixia-same-book-registry-closed-55sb9d3h/qixia-crosslibrary-registry-closed",
+        "reader_original": "/tmp/external-review-01b-qixia-same-book-registry-closed-55sb9d3h/qixia-crosslibrary-registry-closed/originals/QIXIA-KAO-v3.txt",
         "verifier_now": "2026-11-27T09:00:00Z",
         "earliest_admissible_anchor": {
           "artifact_id": "crosscheck-2025",
@@ -240,8 +240,8 @@
       "report": {
         "ok": true,
         "summary": "VERIFIED: exact reader bytes match the old receipt; original-time checks and a timely successor-witness bridge validate the complete witness history offline.",
-        "bundle": "/tmp/external-review-02-online-http-complete-ivv5cbup/online-complete-http-flow",
-        "reader_original": "/tmp/external-review-02-online-http-complete-ivv5cbup/online-complete-http-flow/originals/ONLINE-OK-1.txt",
+        "bundle": "/tmp/external-review-02-online-http-complete-nqlimxlk/online-complete-http-flow",
+        "reader_original": "/tmp/external-review-02-online-http-complete-nqlimxlk/online-complete-http-flow/originals/ONLINE-OK-1.txt",
         "verifier_now": "2026-11-27T09:00:00Z",
         "earliest_admissible_anchor": {
           "artifact_id": "crosscheck",
@@ -348,8 +348,8 @@
       "report": {
         "ok": true,
         "summary": "VERIFIED: signatures, digest bindings, sequence, and renewal links are intact.",
-        "bundle": "/tmp/external-review-03-dengying-v1-tui-happy-oqm4f5za/dengying-registry-timely",
-        "reader_original": "/tmp/external-review-03-dengying-v1-tui-happy-oqm4f5za/reader-brought-by-foreign-process/DENG-YING-v1-tui.txt",
+        "bundle": "/tmp/external-review-03-dengying-v1-tui-happy-sidz1w0b/dengying-registry-timely",
+        "reader_original": "/tmp/external-review-03-dengying-v1-tui-happy-sidz1w0b/reader-brought-by-foreign-process/DENG-YING-v1-tui.txt",
         "verifier_now": "2026-11-27T09:00:00Z",
         "earliest_admissible_anchor": {
           "artifact_id": "crosscheck-2025",
@@ -487,8 +487,8 @@
       "report": {
         "ok": false,
         "summary": "NOT VERIFIED (1 failure(s)); first break is renewal-4.",
-        "bundle": "/tmp/external-review-04-dengying-last-renewal-late-s4398afy/dengying-late-renewal-after-deadline",
-        "reader_original": "/tmp/external-review-04-dengying-last-renewal-late-s4398afy/reader-brought-by-foreign-process/DENG-YING-v1-tui.txt",
+        "bundle": "/tmp/external-review-04-dengying-last-renewal-late-89vs1_2c/dengying-late-renewal-after-deadline",
+        "reader_original": "/tmp/external-review-04-dengying-last-renewal-late-89vs1_2c/reader-brought-by-foreign-process/DENG-YING-v1-tui.txt",
         "verifier_now": "2026-11-27T09:00:00Z",
         "earliest_admissible_anchor": {
           "artifact_id": "crosscheck-2025",
@@ -642,8 +642,8 @@
       "report": {
         "ok": false,
         "summary": "NOT VERIFIED (2 failure(s)); first break is renewal-4.",
-        "bundle": "/tmp/external-review-04b-dengying-date-edit-without-resign-c4oc9rff/dengying-renewal-date-edited-no-resign",
-        "reader_original": "/tmp/external-review-04b-dengying-date-edit-without-resign-c4oc9rff/reader-brought-by-foreign-process/DENG-YING-v1-tui.txt",
+        "bundle": "/tmp/external-review-04b-dengying-date-edit-without-resign-zhaun4jh/dengying-renewal-date-edited-no-resign",
+        "reader_original": "/tmp/external-review-04b-dengying-date-edit-without-resign-zhaun4jh/reader-brought-by-foreign-process/DENG-YING-v1-tui.txt",
         "verifier_now": "2026-11-27T09:00:00Z",
         "earliest_admissible_anchor": {
           "artifact_id": "crosscheck-2025",
@@ -806,13 +806,13 @@
       "report": {
         "ok": false,
         "summary": "NOT VERIFIED (8 failure(s)); first break is reader-original.",
-        "bundle": "/tmp/external-review-05-dengying-swap-reader-to-v2-qiao-_lha8r3u/dengying-registry-timely",
-        "reader_original": "/tmp/external-review-05-dengying-swap-reader-to-v2-qiao-_lha8r3u/reader-brought-by-foreign-process/DENG-YING-v2-qiao.txt",
+        "bundle": "/tmp/external-review-05-dengying-swap-reader-to-v2-qiao-jyt115t3/dengying-registry-timely",
+        "reader_original": "/tmp/external-review-05-dengying-swap-reader-to-v2-qiao-jyt115t3/reader-brought-by-foreign-process/DENG-YING-v2-qiao.txt",
         "verifier_now": "2026-11-27T09:00:00Z",
         "earliest_admissible_anchor": null,
         "break_at": {
           "artifact_id": "reader-original",
-          "path": "/tmp/external-review-05-dengying-swap-reader-to-v2-qiao-_lha8r3u/reader-brought-by-foreign-process/DENG-YING-v2-qiao.txt",
+          "path": "/tmp/external-review-05-dengying-swap-reader-to-v2-qiao-jyt115t3/reader-brought-by-foreign-process/DENG-YING-v2-qiao.txt",
           "reason": "SHA-256 mismatch with manifest"
         },
         "failure_count": 8,
@@ -1080,8 +1080,8 @@
       "report": {
         "ok": false,
         "summary": "NOT VERIFIED (1 failure(s)); first break is migration-2026.",
-        "bundle": "/tmp/external-review-06-qixia-owner-one-day-late-3klvd0yl/qixia-late-delivery",
-        "reader_original": "/tmp/external-review-06-qixia-owner-one-day-late-3klvd0yl/qixia-late-delivery/originals/QIXIA-KAO-v3.txt",
+        "bundle": "/tmp/external-review-06-qixia-owner-one-day-late-ktcizsmn/qixia-late-delivery",
+        "reader_original": "/tmp/external-review-06-qixia-owner-one-day-late-ktcizsmn/qixia-late-delivery/originals/QIXIA-KAO-v3.txt",
         "verifier_now": "2026-11-27T09:00:00Z",
         "earliest_admissible_anchor": {
           "artifact_id": "crosscheck-2025",
@@ -1200,8 +1200,8 @@
       "report": {
         "ok": false,
         "summary": "NOT VERIFIED (1 failure(s)); first break is migration-2026.",
-        "bundle": "/tmp/external-review-07-qixia-stamp-after-trust-end-np49jacu/qixia-post-trust-stamp",
-        "reader_original": "/tmp/external-review-07-qixia-stamp-after-trust-end-np49jacu/qixia-post-trust-stamp/originals/QIXIA-KAO-v3.txt",
+        "bundle": "/tmp/external-review-07-qixia-stamp-after-trust-end-b9ety5hn/qixia-post-trust-stamp",
+        "reader_original": "/tmp/external-review-07-qixia-stamp-after-trust-end-b9ety5hn/qixia-post-trust-stamp/originals/QIXIA-KAO-v3.txt",
         "verifier_now": "2026-11-27T09:00:00Z",
         "earliest_admissible_anchor": {
           "artifact_id": "crosscheck-2025",
@@ -1320,8 +1320,8 @@
       "report": {
         "ok": true,
         "summary": "VERIFIED: signatures, digest bindings, sequence, and renewal links are intact.",
-        "bundle": "/tmp/external-review-08-registry-closed-history-still-verifies-ivr6eque/dengying-registry-closed",
-        "reader_original": "/tmp/external-review-08-registry-closed-history-still-verifies-ivr6eque/reader-brought-by-foreign-process/DENG-YING-v1-tui.txt",
+        "bundle": "/tmp/external-review-08-registry-closed-history-still-verifies-gyyrhpdq/dengying-registry-closed",
+        "reader_original": "/tmp/external-review-08-registry-closed-history-still-verifies-gyyrhpdq/reader-brought-by-foreign-process/DENG-YING-v1-tui.txt",
         "verifier_now": "2026-11-27T09:00:00Z",
         "earliest_admissible_anchor": {
           "artifact_id": "crosscheck-2025",
@@ -1472,7 +1472,7 @@
       "report": {
         "ok": false,
         "summary": "NOT VERIFIED: registry's current statement alone cannot re-prove prior witnessing; original point-in-time credentials are required.",
-        "bundle": "/tmp/external-review-09-registry-today-statement-only-8nyxzgsj/registry-statement-only",
+        "bundle": "/tmp/external-review-09-registry-today-statement-only-d2guibav/registry-statement-only",
         "reader_original": null,
         "verifier_now": "2026-11-27T09:00:00Z",
         "earliest_admissible_anchor": {

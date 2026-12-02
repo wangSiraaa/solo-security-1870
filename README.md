@@ -40,6 +40,19 @@
 # 机器可读报告
 ./verify_independent.py <bundle-dir> --original <file> --json
 
+# 开箱函增补页：公证接收、禁共箱、合件开卷与旧收条复核
+python3 scripts/handover_demo.py
+python3 scripts/test_handover.py -v
+python3 scripts/verify_handover.py --json
+python3 deliverables/verify_independent.py deliverables/handover --json
+# 或：
+./coop handover --demo
+./coop handover --test
+./coop handover --verify --json
+```
+
+新增的交接模拟选择**方案 A：档主按公证处在封箱时公布的箱规，预先密封不可途中改组的整组方案**。它用精确实件 ID 区分同名页/同页版本，校验摘要到来源页和独立身份许可的链路，执行禁共箱、全组到齐才开卷、同封条幂等、许可更新只对新封交接生效、已发卷按原快照复核，并拒绝借旧收条重新接箱。完整结果见 [`deliverables/handover/HANDOVER_REPORT.md`](deliverables/handover/HANDOVER_REPORT.md) 与 [`deliverables/handover/handover-report.json`](deliverables/handover/handover-report.json)。
+
 # 启动本地模拟见证/登记服务（127.0.0.1；端口自选或固定）
 ./coop serve --port 8765
 curl http://127.0.0.1:8765/health
@@ -65,10 +78,13 @@ deliverables/            可交给陌生读者/异馆的实际交付物
   verify_independent.py  独立验证器，仅标准库 + openssl
   bundles/*.zip          自包含包、轻量链、负面变异
   reader-originals/      读者带来的两版差一字原稿
+  handover/              开箱函增补页交接方案、签名记录、场景报告和独立验证器
   reviews/               另一本地进程的实际复核报告
 scripts/external_review.py
                          从 ZIP 暂存并启动新进程复核
 scripts/online_flow.py   启动 HTTP 见证进程并办理在线正常稿
+scripts/handover_demo.py 运行公证运输/权限/禁共箱/开卷/重放场景
+scripts/test_handover.py 交接状态机单元测试
 ```
 
 ## 已实现的关键安全性质

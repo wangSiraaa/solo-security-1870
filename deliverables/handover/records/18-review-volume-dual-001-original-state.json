@@ -1,0 +1,55 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "notary-office-2026",
+  "data": {
+    "review_id": "REV-VOL-DUAL-001",
+    "volume_id": "VOL-DUAL-001",
+    "reviewed_at": "2026-12-01T16:00:00Z",
+    "reviewer_id": "notary-review-2026",
+    "result": "verified-from-original-issuance",
+    "state_basis": "original signed grant/transport/cobox snapshot and arrival receipts",
+    "checks": [
+      {
+        "check": "volume-exists",
+        "status": "pass"
+      },
+      {
+        "check": "opening-snapshot-frozen",
+        "status": "pass",
+        "page_grant_id": "PG-OPENING-SUPP-INITIAL-20261129"
+      },
+      {
+        "check": "all-required-seals-arrived",
+        "status": "pass",
+        "seal_ids": [
+          "SEAL-PLAN-DUAL-001-01",
+          "SEAL-PLAN-DUAL-001-02"
+        ]
+      },
+      {
+        "check": "actual-page-ids-and-digests",
+        "status": "pass",
+        "pages": [
+          [
+            "ITEM-JIA-ROSTER-001",
+            "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e"
+          ],
+          [
+            "ITEM-YI-PAY-ORIG-V1",
+            "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a"
+          ]
+        ]
+      },
+      {
+        "check": "forbidden-cobox-at-issuance",
+        "status": "pass"
+      },
+      {
+        "check": "later-permissions-not-applied",
+        "status": "pass"
+      }
+    ]
+  },
+  "signature_b64": "0i9MwJ0L8oZw1xR7XKgVx6NyqJ0eC3z8KwnlzweeZFBqu+M5Bwxe9ffeZShiEIFZSeyoTUvv7I9RUM6rMborBg=="
+}

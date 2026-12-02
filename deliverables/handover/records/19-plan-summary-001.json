@@ -1,0 +1,162 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "owner-coop-custody-2026",
+  "data": {
+    "schema": "handover-plan/1",
+    "plan_id": "PLAN-SUMMARY-001",
+    "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+    "group_id": "GROUP-JIA-YI-JOINT",
+    "strategy": "owner-presealed-whole-group",
+    "status": "sealed",
+    "created_at": "2026-12-01T12:40:00Z",
+    "sealed_at": "2026-12-01T13:00:00Z",
+    "sealing_rule": "owner seals complete group before dispatch; no regrouping en route",
+    "group_rule": {
+      "group_id": "GROUP-JIA-YI-JOINT",
+      "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+      "logical_page_ids": [
+        "JIA-ROSTER",
+        "YI-PAYMENT"
+      ],
+      "split_transport_allowed": true,
+      "co_box_allowed": false,
+      "arrival_rule": "all required box seals arrive and remain intact",
+      "opening_rule": "register opening only after complete group in one notary session"
+    },
+    "requirements": [
+      {
+        "logical_page_id": "JIA-ROSTER"
+      },
+      {
+        "logical_page_id": "YI-PAYMENT"
+      }
+    ],
+    "selections": [
+      {
+        "logical_page_id": "JIA-ROSTER",
+        "item_id": "ITEM-JIA-ROSTER-001",
+        "title": "名册",
+        "content_class": "roster",
+        "sha256": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+        "deliverable_kind": "original-page",
+        "authorization_id": "AUTH-JIA-002",
+        "identity_grant_id": "IDP-ROSTER-2026-001",
+        "is_approved_summary": false
+      },
+      {
+        "logical_page_id": "YI-PAYMENT",
+        "item_id": "ITEM-YI-PAY-SUMMARY-001",
+        "title": "付款摘要",
+        "content_class": "payment-summary",
+        "sha256": "ffbbcc993e4ab20d17477b1963b7ea9bb0e6579f476a52f0950202450ac5aeec",
+        "deliverable_kind": "approved-retypeset-summary",
+        "authorization_id": "AUTH-YI-SUMMARY-001",
+        "identity_grant_id": "IDP-PAYEE-SUMMARY-2026-001",
+        "is_approved_summary": true
+      }
+    ],
+    "boxes": [
+      {
+        "box_index": 1,
+        "contents": [
+          {
+            "content_id": "ITEM-JIA-ROSTER-001",
+            "logical_page_id": "JIA-ROSTER",
+            "title": "名册",
+            "physical_form": "paper-page",
+            "content_class": "roster",
+            "version": "jia-authorized",
+            "book_id": "OPENING-LETTER-2026",
+            "page_no": 12,
+            "sha256": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+            "grant_id": null,
+            "authorization_id": "AUTH-JIA-002",
+            "identity_grant_id": "IDP-ROSTER-2026-001"
+          }
+        ],
+        "box_id": "BOX-PLAN-SUMMARY-001-01",
+        "seal_id": "SEAL-PLAN-SUMMARY-001-01",
+        "seal_number": "SL-8B4A6528B96C9CDB",
+        "seal_token_sha256": "8b4a6528b96c9cdbcbc705f6dca186eb07fe8c4c00afc2c715c56e77f9c80587",
+        "sealed_content_sha256": "7de25553fdf189d1196b252278827b9f4d47d380391dfbc664bebd2b4bc8e260",
+        "receipt_coupon_id": "CPN-PLAN-SUMMARY-001-01",
+        "sealed_at": "2026-12-01T13:00:00Z"
+      },
+      {
+        "box_index": 2,
+        "contents": [
+          {
+            "content_id": "ITEM-YI-PAY-SUMMARY-001",
+            "logical_page_id": "YI-PAYMENT",
+            "title": "付款摘要",
+            "physical_form": "retypeset-summary",
+            "content_class": "payment-summary",
+            "version": "retypeset-2026-12-01",
+            "book_id": "OPENING-LETTER-2026",
+            "page_no": "S-13",
+            "sha256": "ffbbcc993e4ab20d17477b1963b7ea9bb0e6579f476a52f0950202450ac5aeec",
+            "grant_id": null,
+            "authorization_id": "AUTH-YI-SUMMARY-001",
+            "identity_grant_id": "IDP-PAYEE-SUMMARY-2026-001"
+          }
+        ],
+        "box_id": "BOX-PLAN-SUMMARY-001-02",
+        "seal_id": "SEAL-PLAN-SUMMARY-001-02",
+        "seal_number": "SL-62943721EDD37790",
+        "seal_token_sha256": "62943721edd37790282f339844fcc422380768114fb477ee2f45a8fa4f11edd8",
+        "sealed_content_sha256": "31ff47ed8423acebec445e5581dc544c64a3d9baf8bbd064cf891d29022a85ab",
+        "receipt_coupon_id": "CPN-PLAN-SUMMARY-001-02",
+        "sealed_at": "2026-12-01T13:00:00Z"
+      }
+    ],
+    "permission_snapshot": {
+      "page_grant_id": "PG-OPENING-SUPP-SUMMARY-20261201",
+      "identity_grant_ids": [
+        "IDP-ROSTER-2026-001",
+        "IDP-PAYEE-SUMMARY-2026-001"
+      ],
+      "cobox_policy_id": "COBOX-NOTARY-2026-11",
+      "transport_permit_id": "TP-NOTARY-2BOX-20261128",
+      "digests": {
+        "page_grant": {
+          "grant_id": "PG-OPENING-SUPP-SUMMARY-20261201",
+          "sha256": "68290e4baff24167f3972a6c2319e67efda3d4c225822625271dd1324d44ff31"
+        },
+        "identity_grants": [
+          {
+            "identity_grant_id": "IDP-ROSTER-2026-001",
+            "sha256": "a5b9c26ef2d60d6df28ce6fc0a5f2255b002e8d3455b9bd42610fb6dcc8a9ba3"
+          },
+          {
+            "identity_grant_id": "IDP-PAYEE-SUMMARY-2026-001",
+            "sha256": "901eb8ac1810cbb0151b8f14fe525f4d33e5b401cafeef2ceced91e397b1179e"
+          }
+        ],
+        "cobox_policy": {
+          "policy_id": "COBOX-NOTARY-2026-11",
+          "sha256": "0c695f21089c59e6a1b5d9c9bc68e4faa42a52baea31e860c0ca1baa535a066f"
+        },
+        "transport_permit": {
+          "permit_id": "TP-NOTARY-2BOX-20261128",
+          "sha256": "d791b504d5164880140ba089d4ec118bc4423d9a6e49c36dbb896d6065b5b907"
+        },
+        "physical_item_digests": {
+          "ITEM-JIA-ROSTER-001": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+          "ITEM-YI-PAY-SUMMARY-001": "ffbbcc993e4ab20d17477b1963b7ea9bb0e6579f476a52f0950202450ac5aeec"
+        }
+      }
+    },
+    "transport_snapshot": {
+      "permit_id": "TP-NOTARY-2BOX-20261128",
+      "route_id": "ROUTE-COOP-SCHOOL-NOTARY-01",
+      "trips_allowed": 1,
+      "max_sealed_boxes_per_trip": 2,
+      "available_cells": [
+        "CELL-TRANSPORT-01",
+        "CELL-TRANSPORT-02"
+      ]
+    }
+  },
+  "signature_b64": "uom+JY+hD5zV418YJNgCHk4kLW7gBl183GPRC4iCManERyUV0y3TWsB1aDHRc507/IlaN9aMR5K0jHleoJcCBw=="
+}

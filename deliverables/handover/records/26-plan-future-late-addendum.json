@@ -1,0 +1,108 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "owner-coop-custody-2026",
+  "data": {
+    "schema": "handover-plan/1",
+    "plan_id": "PLAN-FUTURE-LATE-003",
+    "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+    "group_id": "GROUP-LATE-ADDENDUM",
+    "strategy": "owner-presealed-whole-group",
+    "status": "sealed",
+    "created_at": "2026-12-01T15:00:00Z",
+    "sealed_at": "2026-12-01T15:30:00Z",
+    "sealing_rule": "owner seals complete group before dispatch; no regrouping en route",
+    "group_rule": {
+      "group_id": "GROUP-LATE-ADDENDUM",
+      "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+      "logical_page_ids": [
+        "LATE-ADDENDUM"
+      ],
+      "split_transport_allowed": false,
+      "co_box_allowed": true,
+      "arrival_rule": "single sealed addendum packet",
+      "opening_rule": "open as a future new handover only"
+    },
+    "requirements": [
+      {
+        "logical_page_id": "LATE-ADDENDUM",
+        "requested_item_id": "ITEM-LATE-ADDENDUM-003"
+      }
+    ],
+    "selections": [
+      {
+        "logical_page_id": "LATE-ADDENDUM",
+        "item_id": "ITEM-LATE-ADDENDUM-003",
+        "title": "增补许可第三页",
+        "content_class": "addendum-page",
+        "sha256": "eed5775f2b9446901c465ca911d1b4e278bdf561446c0d5ec286114bcd5ba80b",
+        "deliverable_kind": "original-page",
+        "authorization_id": "AUTH-LATE-003",
+        "identity_grant_id": null,
+        "is_approved_summary": false
+      }
+    ],
+    "boxes": [
+      {
+        "box_index": 1,
+        "contents": [
+          {
+            "content_id": "ITEM-LATE-ADDENDUM-003",
+            "logical_page_id": "LATE-ADDENDUM",
+            "title": "增补许可第三页",
+            "physical_form": "paper-page",
+            "content_class": "addendum-page",
+            "version": "late-2026-12-01",
+            "book_id": "OPENING-LETTER-2026-SUPP",
+            "page_no": 3,
+            "sha256": "eed5775f2b9446901c465ca911d1b4e278bdf561446c0d5ec286114bcd5ba80b",
+            "grant_id": null,
+            "authorization_id": "AUTH-LATE-003",
+            "identity_grant_id": null
+          }
+        ],
+        "box_id": "BOX-PLAN-FUTURE-LATE-003-01",
+        "seal_id": "SEAL-PLAN-FUTURE-LATE-003-01",
+        "seal_number": "SL-170B50464C9D877C",
+        "seal_token_sha256": "170b50464c9d877c45ff37c4958d199266f5b85046d3be2154a4223d8d8ba3f1",
+        "sealed_content_sha256": "e5607928a581183a7de1243d24a025e770e56864d6ee4cc6ab941fb77b6d958c",
+        "receipt_coupon_id": "CPN-PLAN-FUTURE-LATE-003-01",
+        "sealed_at": "2026-12-01T15:30:00Z"
+      }
+    ],
+    "permission_snapshot": {
+      "page_grant_id": "PG-LATE-ADDENDUM-20261201-1500",
+      "identity_grant_ids": [],
+      "cobox_policy_id": "COBOX-NOTARY-2026-11",
+      "transport_permit_id": "TP-NOTARY-1BOX-20261201",
+      "digests": {
+        "page_grant": {
+          "grant_id": "PG-LATE-ADDENDUM-20261201-1500",
+          "sha256": "b8cb33957d1a77241f14f3c0c71e1d61118f80b407745f29e96bde446eb23113"
+        },
+        "identity_grants": [],
+        "cobox_policy": {
+          "policy_id": "COBOX-NOTARY-2026-11",
+          "sha256": "0c695f21089c59e6a1b5d9c9bc68e4faa42a52baea31e860c0ca1baa535a066f"
+        },
+        "transport_permit": {
+          "permit_id": "TP-NOTARY-1BOX-20261201",
+          "sha256": "6f36ca9685fca21d7d880abc0749d1f69c6ae93a4d14e2837c89b729dad7a589"
+        },
+        "physical_item_digests": {
+          "ITEM-LATE-ADDENDUM-003": "eed5775f2b9446901c465ca911d1b4e278bdf561446c0d5ec286114bcd5ba80b"
+        }
+      }
+    },
+    "transport_snapshot": {
+      "permit_id": "TP-NOTARY-1BOX-20261201",
+      "route_id": "ROUTE-COOP-SCHOOL-NOTARY-01",
+      "trips_allowed": 1,
+      "max_sealed_boxes_per_trip": 1,
+      "available_cells": [
+        "CELL-TRANSPORT-01"
+      ]
+    }
+  },
+  "signature_b64": "D9O2Uo3GCjLCFRW10TtZUBRV3QoQZX9/Jqcj73j90NFuxc/8NpkuKmURFPvVPbJJbQnZBb2j3CHo0f9WCOxJAw=="
+}

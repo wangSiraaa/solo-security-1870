@@ -1,0 +1,801 @@
+{
+  "schema": "handover-demo-report/1",
+  "generated_at": "2026-12-02T00:09:51Z",
+  "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+  "chosen_option": "A-owner-presealed-whole-group-plans",
+  "alternative_not_implemented_as_primary": "B-counter-grouped-independent-packets",
+  "invariants": [
+    "exact physical item IDs disambiguate same-title pages and versions",
+    "summary requires source item/page/digest trace and separate identity grant",
+    "co-box policy is evaluated independently of per-page permission",
+    "joint group opens only after every actual seal arrives intact",
+    "same seal delivery is idempotent",
+    "permission updates affect only later sealed handovers",
+    "filed volumes are reviewed from original issuance snapshot",
+    "old receipt is evidence, not reusable transport authorization"
+  ],
+  "legacy_verification": [
+    {
+      "check_id": "legacy-qixia-self-contained",
+      "ok": true,
+      "report": "deliverables/handover/legacy-qixia-self-contained-report.json"
+    },
+    {
+      "check_id": "legacy-dengying-original-binding",
+      "ok": true,
+      "report": "deliverables/handover/legacy-dengying-original-binding-report.json"
+    },
+    {
+      "check_id": "legacy-handover-old-entry",
+      "ok": true,
+      "report": "deliverables/handover/legacy-handover-old-entry-report.json",
+      "signature_valid_checks": 30
+    }
+  ],
+  "scenario_results": {
+    "happy_dual_box": {
+      "plan_id": "PLAN-DUAL-001",
+      "batch_id": "BATCH-DUAL-001",
+      "volume_id": "VOL-DUAL-001",
+      "boxes": [
+        {
+          "box_id": "BOX-PLAN-DUAL-001-01",
+          "seal_id": "SEAL-PLAN-DUAL-001-01",
+          "seal_number": "SL-AF443CEA22C03A0E",
+          "batch_id": "BATCH-DUAL-001",
+          "plan_id": "PLAN-DUAL-001",
+          "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+          "group_id": "GROUP-JIA-YI-JOINT",
+          "contents": [
+            {
+              "content_id": "ITEM-JIA-ROSTER-001",
+              "logical_page_id": "JIA-ROSTER",
+              "title": "名册",
+              "physical_form": "paper-page",
+              "content_class": "roster",
+              "version": "jia-authorized",
+              "book_id": "OPENING-LETTER-2026",
+              "page_no": 12,
+              "sha256": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+              "grant_id": null,
+              "authorization_id": "AUTH-JIA-001",
+              "identity_grant_id": "IDP-ROSTER-2026-001"
+            }
+          ],
+          "receipt_coupon_id": "CPN-PLAN-DUAL-001-01",
+          "receipt_id": "RCP-CPN-PLAN-DUAL-001-01",
+          "arrival": {
+            "arrival_id": "ARR-SEAL-PLAN-DUAL-001-01",
+            "arrived_at": "2026-12-01T10:20:00Z",
+            "seal_intact": true
+          }
+        },
+        {
+          "box_id": "BOX-PLAN-DUAL-001-02",
+          "seal_id": "SEAL-PLAN-DUAL-001-02",
+          "seal_number": "SL-F0119B9DD1FAFC2F",
+          "batch_id": "BATCH-DUAL-001",
+          "plan_id": "PLAN-DUAL-001",
+          "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+          "group_id": "GROUP-JIA-YI-JOINT",
+          "contents": [
+            {
+              "content_id": "ITEM-YI-PAY-ORIG-V1",
+              "logical_page_id": "YI-PAYMENT",
+              "title": "付款原单",
+              "physical_form": "paper-page",
+              "content_class": "payment-original",
+              "version": "v1",
+              "book_id": "OPENING-LETTER-2026",
+              "page_no": 13,
+              "sha256": "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a",
+              "grant_id": null,
+              "authorization_id": "AUTH-YI-ORIG-001",
+              "identity_grant_id": "IDP-PAYMENT-ORIG-2026-001"
+            }
+          ],
+          "receipt_coupon_id": "CPN-PLAN-DUAL-001-02",
+          "receipt_id": "RCP-CPN-PLAN-DUAL-001-02",
+          "arrival": {
+            "arrival_id": "ARR-SEAL-PLAN-DUAL-001-02",
+            "arrived_at": "2026-12-01T10:45:00Z",
+            "seal_intact": true
+          }
+        }
+      ],
+      "owner_disconnect": {
+        "owner_id": "owner-coop-custody-2026",
+        "channel": "message-gateway",
+        "reachable": false,
+        "since": "2026-12-01T10:00:00Z",
+        "last_known_state": "pre-sealed plan and seals already handed to transport",
+        "counter_requires_owner_contact": false
+      },
+      "review": {
+        "review_id": "REV-VOL-DUAL-001",
+        "volume_id": "VOL-DUAL-001",
+        "reviewed_at": "2026-12-01T16:00:00Z",
+        "reviewer_id": "notary-review-2026",
+        "result": "verified-from-original-issuance",
+        "state_basis": "original signed grant/transport/cobox snapshot and arrival receipts",
+        "checks": [
+          {
+            "check": "volume-exists",
+            "status": "pass"
+          },
+          {
+            "check": "opening-snapshot-frozen",
+            "status": "pass",
+            "page_grant_id": "PG-OPENING-SUPP-INITIAL-20261129"
+          },
+          {
+            "check": "all-required-seals-arrived",
+            "status": "pass",
+            "seal_ids": [
+              "SEAL-PLAN-DUAL-001-01",
+              "SEAL-PLAN-DUAL-001-02"
+            ]
+          },
+          {
+            "check": "actual-page-ids-and-digests",
+            "status": "pass",
+            "pages": [
+              [
+                "ITEM-JIA-ROSTER-001",
+                "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e"
+              ],
+              [
+                "ITEM-YI-PAY-ORIG-V1",
+                "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a"
+              ]
+            ]
+          },
+          {
+            "check": "forbidden-cobox-at-issuance",
+            "status": "pass"
+          },
+          {
+            "check": "later-permissions-not-applied",
+            "status": "pass"
+          }
+        ]
+      }
+    },
+    "summary_only": {
+      "volume_id": "VOL-SUMMARY-001",
+      "plan_id": "PLAN-SUMMARY-001"
+    },
+    "ship_then_route_change": {
+      "decision": "return-for-reseal",
+      "code": "route-capacity-change-presealed-plan-not-applicable",
+      "route_change_at": "2026-12-01T12:00:00Z",
+      "counter_arrival_at": "2026-12-01T13:10:00Z",
+      "old_permit_id": "TP-NOTARY-2BOX-20261128",
+      "current_permit_id": "TP-NOTARY-1BOX-20261201",
+      "required_sealed_boxes": 2,
+      "current_capacity": 1,
+      "group_complete": true,
+      "no_regroup_en_route": true,
+      "no_counter_original_request": true,
+      "reason": "the immutable whole-group plan no longer fits the changed route; return the sealed plan for owner reseal/replan rather than breaking seals or merging forbidden pages"
+    },
+    "late_permission": {
+      "future_plan_id": "PLAN-FUTURE-LATE-003",
+      "amendment_decision": {
+        "result": "rejected",
+        "code": "permission-update-not-retroactive",
+        "volume_id": "VOL-DUAL-001",
+        "late_grant_id": "PG-LATE-ADDENDUM-20261201-1500",
+        "rule": "updates apply only to handovers sealed after the update; filed volumes are reviewed under original issuance",
+        "volume_remains": "opened-and-signed",
+        "review_basis": "PG-OPENING-SUPP-INITIAL-20261129",
+        "plan_sealed_at": "2026-12-01T09:00:00Z",
+        "grant_effective_at": "2026-12-01T15:00:00Z"
+      }
+    },
+    "old_receipt_reuse": {
+      "decision_id": "DEC-REQ-OLD-RECEIPT-20261201-001",
+      "request_id": "REQ-OLD-RECEIPT-20261201-001",
+      "requested_at": "2026-12-01T16:30:00Z",
+      "presenter_id": "PERSON-ZHAO-99",
+      "old_receipt_id": "RCP-CPN-PLAN-DUAL-001-01",
+      "result": "rejected",
+      "code": "old-receipt-replay-or-reuse",
+      "reasons": [
+        "receipt-is-a-custody-event-record-not-a-new-transport-authorization",
+        "same-seal-deliveries-are-idempotent-and-are-not-counted-again",
+        "old-permission-state-cannot-authorize-a-new-handover",
+        "receipt-already-settled-by-ARR-SEAL-PLAN-DUAL-001-01",
+        "linked-to-filed-volume-VOL-DUAL-001",
+        "presenter-PERSON-ZHAO-99-is-not-authorized-courier-COURIER-CHEN-07"
+      ],
+      "linked": {
+        "batch_id": "BATCH-DUAL-001",
+        "plan_id": "PLAN-DUAL-001",
+        "box_seal_id": "SEAL-PLAN-DUAL-001-01",
+        "coupon_id": "CPN-PLAN-DUAL-001-01",
+        "arrival_id": "ARR-SEAL-PLAN-DUAL-001-01",
+        "volume_id": "VOL-DUAL-001",
+        "coupon_state": "filed"
+      },
+      "no_new_batch": true,
+      "no_new_seal_count": true,
+      "no_volume_created": true
+    }
+  },
+  "signature_verification": {
+    "record_count": 29,
+    "all_signatures_valid": true
+  },
+  "checks": [
+    {
+      "id": "legacy-qixia-self-contained",
+      "status": "pass",
+      "message": "old verify_independent entry still validates signed synthetic agreement and effective witness chain",
+      "evidence": {
+        "returncode": 0,
+        "summary": "VERIFIED: exact reader bytes match the old receipt; original-time checks and a timely successor-witness bridge validate the complete witness history offline.",
+        "bundle": "deliverables/bundles/qixia-crosslibrary",
+        "stderr": ""
+      }
+    },
+    {
+      "id": "legacy-dengying-original-binding",
+      "status": "pass",
+      "message": "old verify_independent entry still validates signed synthetic agreement and effective witness chain",
+      "evidence": {
+        "returncode": 0,
+        "summary": "VERIFIED: signatures, digest bindings, sequence, and renewal links are intact.",
+        "bundle": "deliverables/bundles/dengying-registry-timely",
+        "stderr": ""
+      }
+    },
+    {
+      "id": "s1-dual-box-partition",
+      "status": "pass",
+      "message": "A roster and B payment original are assigned to two actual sealed boxes",
+      "evidence": {
+        "box_ids": [
+          "BOX-PLAN-DUAL-001-01",
+          "BOX-PLAN-DUAL-001-02"
+        ],
+        "seal_ids": [
+          "SEAL-PLAN-DUAL-001-01",
+          "SEAL-PLAN-DUAL-001-02"
+        ]
+      }
+    },
+    {
+      "id": "s1-no-forbidden-cobox",
+      "status": "pass",
+      "message": "each planned box passes the independent forbidden-co-box table",
+      "evidence": {}
+    },
+    {
+      "id": "s1-owner-disconnect-irrelevant",
+      "status": "pass",
+      "message": "Option A can be checked at counter from the sealed plan/receipts while owner is unreachable",
+      "evidence": {
+        "owner_disconnect": {
+          "owner_id": "owner-coop-custody-2026",
+          "channel": "message-gateway",
+          "reachable": false,
+          "since": "2026-12-01T10:00:00Z",
+          "last_known_state": "pre-sealed plan and seals already handed to transport",
+          "counter_requires_owner_contact": false
+        }
+      }
+    },
+    {
+      "id": "s1-half-group-not-open",
+      "status": "pass",
+      "message": "only one of two group boxes received: opening registration is blocked",
+      "evidence": {
+        "status": {
+          "plan_id": "PLAN-DUAL-001",
+          "group_id": "GROUP-JIA-YI-JOINT",
+          "required_seal_ids": [
+            "SEAL-PLAN-DUAL-001-01",
+            "SEAL-PLAN-DUAL-001-02"
+          ],
+          "received_seal_ids": [
+            "SEAL-PLAN-DUAL-001-01"
+          ],
+          "missing_seal_ids": [
+            "SEAL-PLAN-DUAL-001-02"
+          ],
+          "problems": [],
+          "unique_arrival_count": 1,
+          "can_open": false,
+          "reason": "group-incomplete"
+        }
+      }
+    },
+    {
+      "id": "s1-open-half-rejected",
+      "status": "pass",
+      "message": "expected fail-closed code group-not-ready-to-open; got group-not-ready-to-open: a joint group may not be registered as opened until every sealed box arrives intact",
+      "evidence": {
+        "error": {
+          "code": "group-not-ready-to-open",
+          "message": "a joint group may not be registered as opened until every sealed box arrives intact",
+          "details": {
+            "plan_id": "PLAN-DUAL-001",
+            "group_id": "GROUP-JIA-YI-JOINT",
+            "required_seal_ids": [
+              "SEAL-PLAN-DUAL-001-01",
+              "SEAL-PLAN-DUAL-001-02"
+            ],
+            "received_seal_ids": [
+              "SEAL-PLAN-DUAL-001-01"
+            ],
+            "missing_seal_ids": [
+              "SEAL-PLAN-DUAL-001-02"
+            ],
+            "problems": [],
+            "unique_arrival_count": 1,
+            "can_open": false,
+            "reason": "group-incomplete"
+          }
+        }
+      }
+    },
+    {
+      "id": "s1-no-volume-on-half",
+      "status": "pass",
+      "message": "no opening volume was registered for half group",
+      "evidence": {}
+    },
+    {
+      "id": "s1-duplicate-seal-idempotent",
+      "status": "pass",
+      "message": "repeated delivery of same seal does not add a second arrival count",
+      "evidence": {
+        "arrival_count": 1
+      }
+    },
+    {
+      "id": "s1-duplicate-b-idempotent",
+      "status": "pass",
+      "message": "second scan of B is also idempotent",
+      "evidence": {}
+    },
+    {
+      "id": "s1-dual-volume-opened",
+      "status": "pass",
+      "message": "complete joint group opens into one notary volume with exact physical page IDs",
+      "evidence": {
+        "volume_id": "VOL-DUAL-001",
+        "pages": [
+          {
+            "item_id": "ITEM-JIA-ROSTER-001",
+            "title": "名册",
+            "content_class": "roster",
+            "sha256": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+            "deliverable_kind": "original-page",
+            "identity_grant_id": "IDP-ROSTER-2026-001"
+          },
+          {
+            "item_id": "ITEM-YI-PAY-ORIG-V1",
+            "title": "付款原单",
+            "content_class": "payment-original",
+            "sha256": "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a",
+            "deliverable_kind": "original-page",
+            "identity_grant_id": "IDP-PAYMENT-ORIG-2026-001"
+          }
+        ],
+        "box_count": 2
+      }
+    },
+    {
+      "id": "s1-repeated-open-no-new-volume",
+      "status": "pass",
+      "message": "repeated opening request returns existing volume instead of creating another dossier",
+      "evidence": {}
+    },
+    {
+      "id": "s1-actual-seal-manifest",
+      "status": "pass",
+      "message": "software lists only sealed boxes with contents, batch and owning receipt coupon",
+      "evidence": {
+        "manifest": [
+          {
+            "box_id": "BOX-PLAN-DUAL-001-01",
+            "seal_id": "SEAL-PLAN-DUAL-001-01",
+            "seal_number": "SL-AF443CEA22C03A0E",
+            "batch_id": "BATCH-DUAL-001",
+            "plan_id": "PLAN-DUAL-001",
+            "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+            "group_id": "GROUP-JIA-YI-JOINT",
+            "contents": [
+              {
+                "content_id": "ITEM-JIA-ROSTER-001",
+                "logical_page_id": "JIA-ROSTER",
+                "title": "名册",
+                "physical_form": "paper-page",
+                "content_class": "roster",
+                "version": "jia-authorized",
+                "book_id": "OPENING-LETTER-2026",
+                "page_no": 12,
+                "sha256": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+                "grant_id": null,
+                "authorization_id": "AUTH-JIA-001",
+                "identity_grant_id": "IDP-ROSTER-2026-001"
+              }
+            ],
+            "receipt_coupon_id": "CPN-PLAN-DUAL-001-01",
+            "receipt_id": "RCP-CPN-PLAN-DUAL-001-01",
+            "arrival": {
+              "arrival_id": "ARR-SEAL-PLAN-DUAL-001-01",
+              "arrived_at": "2026-12-01T10:20:00Z",
+              "seal_intact": true
+            }
+          },
+          {
+            "box_id": "BOX-PLAN-DUAL-001-02",
+            "seal_id": "SEAL-PLAN-DUAL-001-02",
+            "seal_number": "SL-F0119B9DD1FAFC2F",
+            "batch_id": "BATCH-DUAL-001",
+            "plan_id": "PLAN-DUAL-001",
+            "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+            "group_id": "GROUP-JIA-YI-JOINT",
+            "contents": [
+              {
+                "content_id": "ITEM-YI-PAY-ORIG-V1",
+                "logical_page_id": "YI-PAYMENT",
+                "title": "付款原单",
+                "physical_form": "paper-page",
+                "content_class": "payment-original",
+                "version": "v1",
+                "book_id": "OPENING-LETTER-2026",
+                "page_no": 13,
+                "sha256": "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a",
+                "grant_id": null,
+                "authorization_id": "AUTH-YI-ORIG-001",
+                "identity_grant_id": "IDP-PAYMENT-ORIG-2026-001"
+              }
+            ],
+            "receipt_coupon_id": "CPN-PLAN-DUAL-001-02",
+            "receipt_id": "RCP-CPN-PLAN-DUAL-001-02",
+            "arrival": {
+              "arrival_id": "ARR-SEAL-PLAN-DUAL-001-02",
+              "arrived_at": "2026-12-01T10:45:00Z",
+              "seal_intact": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "s1-later-policy-review-uses-original-state",
+      "status": "pass",
+      "message": "already filed volume is rechecked under its original signed issuance state",
+      "evidence": {
+        "review": {
+          "review_id": "REV-VOL-DUAL-001",
+          "volume_id": "VOL-DUAL-001",
+          "reviewed_at": "2026-12-01T16:00:00Z",
+          "reviewer_id": "notary-review-2026",
+          "result": "verified-from-original-issuance",
+          "state_basis": "original signed grant/transport/cobox snapshot and arrival receipts",
+          "checks": [
+            {
+              "check": "volume-exists",
+              "status": "pass"
+            },
+            {
+              "check": "opening-snapshot-frozen",
+              "status": "pass",
+              "page_grant_id": "PG-OPENING-SUPP-INITIAL-20261129"
+            },
+            {
+              "check": "all-required-seals-arrived",
+              "status": "pass",
+              "seal_ids": [
+                "SEAL-PLAN-DUAL-001-01",
+                "SEAL-PLAN-DUAL-001-02"
+              ]
+            },
+            {
+              "check": "actual-page-ids-and-digests",
+              "status": "pass",
+              "pages": [
+                [
+                  "ITEM-JIA-ROSTER-001",
+                  "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e"
+                ],
+                [
+                  "ITEM-YI-PAY-ORIG-V1",
+                  "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a"
+                ]
+              ]
+            },
+            {
+              "check": "forbidden-cobox-at-issuance",
+              "status": "pass"
+            },
+            {
+              "check": "later-permissions-not-applied",
+              "status": "pass"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s2-original-payment-rejected-under-summary-grant",
+      "status": "pass",
+      "message": "expected fail-closed code unauthorized-requested-item; got unauthorized-requested-item: requested physical page is not authorized by the current signing instrument",
+      "evidence": {
+        "error": {
+          "code": "unauthorized-requested-item",
+          "message": "requested physical page is not authorized by the current signing instrument",
+          "details": {
+            "logical_page_id": "YI-PAYMENT",
+            "requested_item_id": "ITEM-YI-PAY-ORIG-V1",
+            "requested_title": "付款原单",
+            "approved_alternatives": [
+              {
+                "item_id": "ITEM-YI-PAY-SUMMARY-001",
+                "deliverable_kind": "approved-retypeset-summary",
+                "grant_id": "PG-OPENING-SUPP-SUMMARY-20261201"
+              }
+            ],
+            "rule": "use the approved summary page or obtain a new grant; never fall back to the original"
+          }
+        }
+      }
+    },
+    {
+      "id": "s2-summary-without-separate-identity-license",
+      "status": "pass",
+      "message": "expected fail-closed code identity-permission-required; got identity-permission-required: named/identity-bearing item ITEM-YI-PAY-SUMMARY-001 has no separate identity license",
+      "evidence": {
+        "error": {
+          "code": "identity-permission-required",
+          "message": "named/identity-bearing item ITEM-YI-PAY-SUMMARY-001 has no separate identity license",
+          "details": {}
+        }
+      }
+    },
+    {
+      "id": "s2-uses-approved-summary-page",
+      "status": "pass",
+      "message": "summary volume is built from the approved retypeset page with source-page and separate identity trace",
+      "evidence": {
+        "selected": {
+          "logical_page_id": "YI-PAYMENT",
+          "item_id": "ITEM-YI-PAY-SUMMARY-001",
+          "title": "付款摘要",
+          "content_class": "payment-summary",
+          "sha256": "ffbbcc993e4ab20d17477b1963b7ea9bb0e6579f476a52f0950202450ac5aeec",
+          "deliverable_kind": "approved-retypeset-summary",
+          "authorization_id": "AUTH-YI-SUMMARY-001",
+          "identity_grant_id": "IDP-PAYEE-SUMMARY-2026-001",
+          "is_approved_summary": true
+        },
+        "derivation": {
+          "summary_id": "SUM-YI-PAY-2026-001",
+          "source_book_id": "OPENING-LETTER-2026",
+          "source_page_no": 13,
+          "source_item_id": "ITEM-YI-PAY-ORIG-V1",
+          "source_sha256": "91b9675b3ba0441551cb4070654cf28250fc2c7b5c492d09bbc5cf870fffaa2a",
+          "transform": "retypeset-summary"
+        }
+      }
+    },
+    {
+      "id": "s2-summary-and-roster-still-separated",
+      "status": "pass",
+      "message": "payment-derived summary remains in the payment class and is not co-boxed with roster",
+      "evidence": {
+        "boxes": [
+          [
+            "ITEM-JIA-ROSTER-001"
+          ],
+          [
+            "ITEM-YI-PAY-SUMMARY-001"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s2-summary-volume-opened",
+      "status": "pass",
+      "message": "the alternate instrument produces a valid volume using the approved summary, not the failed original",
+      "evidence": {
+        "volume_id": "VOL-SUMMARY-001",
+        "pages": [
+          {
+            "item_id": "ITEM-JIA-ROSTER-001",
+            "title": "名册",
+            "content_class": "roster",
+            "sha256": "05ec94710f98c9891fb46346e439a91f8641ca8fc5432799340daa49776c093e",
+            "deliverable_kind": "original-page",
+            "identity_grant_id": "IDP-ROSTER-2026-001"
+          },
+          {
+            "item_id": "ITEM-YI-PAY-SUMMARY-001",
+            "title": "付款摘要",
+            "content_class": "payment-summary",
+            "sha256": "ffbbcc993e4ab20d17477b1963b7ea9bb0e6579f476a52f0950202450ac5aeec",
+            "deliverable_kind": "approved-retypeset-summary",
+            "identity_grant_id": "IDP-PAYEE-SUMMARY-2026-001"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3-route-change-return-reseal",
+      "status": "pass",
+      "message": "after dispatch the changed one-box route makes the immutable two-box plan inapplicable; no en-route regroup or opening",
+      "evidence": {
+        "decision": {
+          "decision": "return-for-reseal",
+          "code": "route-capacity-change-presealed-plan-not-applicable",
+          "route_change_at": "2026-12-01T12:00:00Z",
+          "counter_arrival_at": "2026-12-01T13:10:00Z",
+          "old_permit_id": "TP-NOTARY-2BOX-20261128",
+          "current_permit_id": "TP-NOTARY-1BOX-20261201",
+          "required_sealed_boxes": 2,
+          "current_capacity": 1,
+          "group_complete": true,
+          "no_regroup_en_route": true,
+          "no_counter_original_request": true,
+          "reason": "the immutable whole-group plan no longer fits the changed route; return the sealed plan for owner reseal/replan rather than breaking seals or merging forbidden pages"
+        }
+      }
+    },
+    {
+      "id": "s3-new-onebox-cannot-sign-old-dual-plan",
+      "status": "pass",
+      "message": "expected fail-closed code transport-capacity-exceeded; got transport-capacity-exceeded: plan needs another sealed box but permit allows 1 per trip",
+      "evidence": {
+        "error": {
+          "code": "transport-capacity-exceeded",
+          "message": "plan needs another sealed box but permit allows 1 per trip",
+          "details": {
+            "max_sealed_boxes": 1,
+            "required_separation": [
+              {
+                "item_id": "ITEM-JIA-ROSTER-001",
+                "content_class": "roster"
+              },
+              {
+                "item_id": "ITEM-YI-PAY-ORIG-V1",
+                "content_class": "payment-original"
+              }
+            ],
+            "forbidden_compression_violations": [
+              {
+                "code": "forbidden-class-cobox",
+                "pair": [
+                  "payment-original",
+                  "roster"
+                ],
+                "left_item_id": "ITEM-JIA-ROSTER-001",
+                "right_item_id": "ITEM-YI-PAY-ORIG-V1",
+                "rule_id": "COBOX-NOTARY-2026-11"
+              }
+            ],
+            "remedy": "use a newer applicable transport specification or return/reseal; never merge forbidden pages"
+          }
+        }
+      }
+    },
+    {
+      "id": "s3-onebox-failure-is-cobox-aware",
+      "status": "pass",
+      "message": "the one-box failure is not solved by merging roster and payment original",
+      "evidence": {
+        "compression_violations": [
+          {
+            "code": "forbidden-class-cobox",
+            "pair": [
+              "payment-original",
+              "roster"
+            ],
+            "left_item_id": "ITEM-JIA-ROSTER-001",
+            "right_item_id": "ITEM-YI-PAY-ORIG-V1",
+            "rule_id": "COBOX-NOTARY-2026-11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4-late-grant-works-for-new-seal",
+      "status": "pass",
+      "message": "the late supplement permission is usable by a handover newly sealed after it arrives",
+      "evidence": {
+        "plan_id": "PLAN-FUTURE-LATE-003",
+        "box_count": 1
+      }
+    },
+    {
+      "id": "s4-late-grant-cannot-amend-filed-volume",
+      "status": "pass",
+      "message": "a later formal supplement cannot erase or replace the already filed dual volume",
+      "evidence": {
+        "decision": {
+          "result": "rejected",
+          "code": "permission-update-not-retroactive",
+          "volume_id": "VOL-DUAL-001",
+          "late_grant_id": "PG-LATE-ADDENDUM-20261201-1500",
+          "rule": "updates apply only to handovers sealed after the update; filed volumes are reviewed under original issuance",
+          "volume_remains": "opened-and-signed",
+          "review_basis": "PG-OPENING-SUPP-INITIAL-20261129",
+          "plan_sealed_at": "2026-12-01T09:00:00Z",
+          "grant_effective_at": "2026-12-01T15:00:00Z"
+        }
+      }
+    },
+    {
+      "id": "s5-old-receipt-reuse-rejected",
+      "status": "pass",
+      "message": "a request using the settled old receipt to re-take/re-accept a box is rejected and creates no count",
+      "evidence": {
+        "decision": {
+          "decision_id": "DEC-REQ-OLD-RECEIPT-20261201-001",
+          "request_id": "REQ-OLD-RECEIPT-20261201-001",
+          "requested_at": "2026-12-01T16:30:00Z",
+          "presenter_id": "PERSON-ZHAO-99",
+          "old_receipt_id": "RCP-CPN-PLAN-DUAL-001-01",
+          "result": "rejected",
+          "code": "old-receipt-replay-or-reuse",
+          "reasons": [
+            "receipt-is-a-custody-event-record-not-a-new-transport-authorization",
+            "same-seal-deliveries-are-idempotent-and-are-not-counted-again",
+            "old-permission-state-cannot-authorize-a-new-handover",
+            "receipt-already-settled-by-ARR-SEAL-PLAN-DUAL-001-01",
+            "linked-to-filed-volume-VOL-DUAL-001",
+            "presenter-PERSON-ZHAO-99-is-not-authorized-courier-COURIER-CHEN-07"
+          ],
+          "linked": {
+            "batch_id": "BATCH-DUAL-001",
+            "plan_id": "PLAN-DUAL-001",
+            "box_seal_id": "SEAL-PLAN-DUAL-001-01",
+            "coupon_id": "CPN-PLAN-DUAL-001-01",
+            "arrival_id": "ARR-SEAL-PLAN-DUAL-001-01",
+            "volume_id": "VOL-DUAL-001",
+            "coupon_state": "filed"
+          },
+          "no_new_batch": true,
+          "no_new_seal_count": true,
+          "no_volume_created": true
+        },
+        "old_receipt_id": "RCP-CPN-PLAN-DUAL-001-01"
+      }
+    },
+    {
+      "id": "s5-replay-after-reuse-request-no-count",
+      "status": "pass",
+      "message": "scanning the old seal again after the reuse request remains idempotent",
+      "evidence": {
+        "arrival_count": 2,
+        "volume_count": 1
+      }
+    },
+    {
+      "id": "signatures-all-valid",
+      "status": "pass",
+      "message": "every generated handover envelope verifies against the published handover trust keys",
+      "evidence": {
+        "record_count": 29,
+        "invalid": []
+      }
+    },
+    {
+      "id": "old-entry-handover-envelopes",
+      "status": "pass",
+      "message": "the original verify_independent.py entry verifies all new handover envelopes against the handover authority policy",
+      "evidence": {
+        "returncode": 0,
+        "summary": "VERIFIED: all supplied signatures, hashes, and declared relationships check.",
+        "signature_valid_checks": 30,
+        "stderr": ""
+      }
+    }
+  ],
+  "failure_count": 0,
+  "all_passed": true
+}

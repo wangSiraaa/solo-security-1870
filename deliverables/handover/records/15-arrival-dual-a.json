@@ -1,0 +1,22 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "notary-office-2026",
+  "data": {
+    "arrival_id": "ARR-SEAL-PLAN-DUAL-001-01",
+    "batch_id": "BATCH-DUAL-001",
+    "plan_id": "PLAN-DUAL-001",
+    "box_id": "BOX-PLAN-DUAL-001-01",
+    "seal_id": "SEAL-PLAN-DUAL-001-01",
+    "seal_number": "SL-AF443CEA22C03A0E",
+    "coupon_id": "CPN-PLAN-DUAL-001-01",
+    "arrived_at": "2026-12-01T10:20:00Z",
+    "seal_intact": true,
+    "expected_content_sha256": "2f0fc11272f3ce39214f83e76bbd99ebd9e1feb2dce098cfa65249e80ef14d9b",
+    "actual_content_sha256": "2f0fc11272f3ce39214f83e76bbd99ebd9e1feb2dce098cfa65249e80ef14d9b",
+    "content_match": true,
+    "presenter_id": "NOTARY-INTAKE-01",
+    "unique_seal_counted": true
+  },
+  "signature_b64": "eKCMEyADu6QXn9cblheYWO9Z4revWJGQDXekyqLNmqZB1GVyuG43AsSfJRklfrq8z/8qbf+hmicagU52xtx6BQ=="
+}

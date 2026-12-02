@@ -5,6 +5,7 @@
 ## 先看结论
 
 - 交割选择、期限、谁持有什么：[`DECISION.md`](DECISION.md)
+- 开箱函增补两页的公证接收/运输批次/禁共箱/合件开卷模拟：[`handover/HANDOVER_REPORT.md`](handover/HANDOVER_REPORT.md)
 - 实际交付 ZIP 的跨进程复核结果：[`reviews/EXTERNAL_REVIEW.md`](reviews/EXTERNAL_REVIEW.md)
 - “先验证 → 移晚续存 → 恢复日期 → 换第二版”的连续操作报告：[`reviews/MUTATION_SEQUENCE.md`](reviews/MUTATION_SEQUENCE.md)
 - 公钥指纹：[`trust/FINGERPRINTS.txt`](trust/FINGERPRINTS.txt)
@@ -79,6 +80,16 @@ python3 verify_independent.py bundles/registry-statement-only
 ```
 
 预期退出码 `2`。当前说明即使有登记处签名，也不能替代历次原时点回条。
+
+## 核验开箱函增补页交接证据
+
+```bash
+python3 handover/verify_handover.py --json
+python3 ../scripts/test_handover.py -v
+python3 verify_independent.py handover --json
+```
+
+`handover/` 中包含精确实件清单、另行许可的身份授权、页面可交分类、禁共箱/合件规则、两箱成卷、摘要替换、一箱运输限制、换箱退回、晚到许可不溯及和旧收条复用拒绝等记录。`handover/manifest.json` 与 `handover/handover-policy.json` 让仓库原有的 `verify_independent.py` 也能按旧入口核验全部新信封；`handover/verify_handover.py` 则检查公钥指纹、记录 manifest 哈希和全部 Ed25519 签名。业务状态机断言由仓库根目录的 `scripts/test_handover.py` 执行。
 
 ## 签名与摘要协议
 

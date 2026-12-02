@@ -1,0 +1,49 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "coop-handover-governance-2026",
+  "data": {
+    "schema": "archive-coop-policy-data/1",
+    "type": "policy",
+    "policy_id": "ACP-HANDOVER-2026-12",
+    "generated_at": "2026-12-02T00:09:51Z",
+    "issued_at": "2026-11-28T09:05:00Z",
+    "simulated_witness": true,
+    "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+    "authorities": {
+      "coop-handover-governance-2026": {
+        "role": "page-classification-and-plan-governance",
+        "valid_from": "2026-01-01T00:00:00Z",
+        "trust_not_after": null
+      },
+      "notary-office-2026": {
+        "role": "notary-transport-rules-intake-opening",
+        "valid_from": "2026-01-01T00:00:00Z",
+        "trust_not_after": null
+      },
+      "identity-controller-2026": {
+        "role": "separate-identity-release-controller",
+        "valid_from": "2026-01-01T00:00:00Z",
+        "trust_not_after": null
+      },
+      "transport-carrier-2026": {
+        "role": "transport-batch-and-route-change",
+        "valid_from": "2026-01-01T00:00:00Z",
+        "trust_not_after": null
+      },
+      "owner-coop-custody-2026": {
+        "role": "owner-pre-sealed-group-plan-custody",
+        "valid_from": "2026-01-01T00:00:00Z",
+        "trust_not_after": null
+      }
+    },
+    "rules": {
+      "exact_physical_item_ids_required": true,
+      "summary_requires_source_trace_and_identity_grant": true,
+      "cobox_policy_independent_of_page_permission": true,
+      "joint_group_requires_all_seals": true,
+      "permission_updates_apply_only_to_new_seals": true
+    }
+  },
+  "signature_b64": "DoPfR1MydUk6/ZpNwrxNsyO/zoZEYOTmx4pJF0Zk+6jBELsSx3krwP+EzoX1hm0BnWRWu0YLL29ns3A4iv3OCg=="
+}

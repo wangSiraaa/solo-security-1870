@@ -1,6 +1,6 @@
-.PHONY: all demo build online review mutation verify clean
+.PHONY: all demo build online review mutation verify handover handover-test handover-verify clean
 
-all: demo
+all: demo handover
 
 demo:
 	./run_demo.sh
@@ -17,6 +17,15 @@ review:
 
 mutation:
 	python3 scripts/mutation_sequence.py
+
+handover:
+	python3 scripts/handover_demo.py
+
+handover-test:
+	python3 scripts/test_handover.py -v
+
+handover-verify:
+	python3 scripts/verify_handover.py
 
 verify:
 	@test -n "$(BUNDLE)" || (echo "usage: make verify BUNDLE=path [ORIGINAL=path]"; exit 2)

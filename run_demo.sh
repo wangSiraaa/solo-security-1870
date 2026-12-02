@@ -6,13 +6,13 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$ROOT"
 
-echo "[1/5] Building simulated authorities, manuscripts, receipts, and mutations..."
+echo "[1/6] Building simulated authorities, manuscripts, receipts, and mutations..."
 ./coop build
 
-echo "[2/5] Exercising online normal path through a separate HTTP witness process..."
+echo "[2/6] Exercising online normal path through a separate HTTP witness process..."
 python3 scripts/online_flow.py
 
-echo "[3/5] Checking that the two one-character originals really differ by one character..."
+echo "[3/6] Checking that the two one-character originals really differ by one character..."
 python3 - <<'PY'
 from pathlib import Path
 import difflib, json
@@ -28,12 +28,17 @@ print('OK: whole files differ only by 推 -> 敲')
 PY
 
 echo
-echo "[4/5] Running independent local process from staged ZIP deliverables..."
+echo "[4/6] Running independent local process from staged ZIP deliverables..."
 python3 scripts/external_review.py
 python3 scripts/mutation_sequence.py
 
+echo "[5/6] Building and checking the notary handover/transport scenario..."
+python3 scripts/handover_demo.py
+python3 scripts/test_handover.py
+python3 deliverables/handover/verify_handover.py --json >/tmp/handover_verify_run_demo.json
+
 echo
-echo "[5/5] Writing public SHA-256 manifest..."
+echo "[6/6] Writing public SHA-256 manifest..."
 python3 - <<'PY'
 from pathlib import Path
 import hashlib
@@ -43,6 +48,7 @@ paths = [root / 'verify_independent.py', root / 'policy.json',
 paths += sorted((root / 'trust').glob('*'))
 paths += sorted((root / 'bundles').glob('*.zip'))
 paths += sorted((root / 'reader-originals').glob('*'))
+paths += sorted(p for p in (root / 'handover').rglob('*') if p.is_file())
 lines = []
 for p in paths:
     if p.is_file():
@@ -54,6 +60,7 @@ PY
 
 chmod -R a+rX deliverables
 chmod 755 deliverables/verify_independent.py
+chmod 755 deliverables/handover/verify_handover.py
 
 echo
-echo "Done. Start with deliverables/README.md and deliverables/reviews/EXTERNAL_REVIEW.md"
+echo "Done. Start with deliverables/README.md, deliverables/handover/HANDOVER_REPORT.md, and deliverables/reviews/EXTERNAL_REVIEW.md"

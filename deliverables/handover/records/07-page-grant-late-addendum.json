@@ -1,0 +1,28 @@
+{
+  "schema": "archive-coop-envelope/1",
+  "algorithm": "Ed25519",
+  "key_id": "coop-handover-governance-2026",
+  "data": {
+    "schema": "page-release-grant-data/1",
+    "type": "page-release-grant",
+    "grant_id": "PG-LATE-ADDENDUM-20261201-1500",
+    "issued_at": "2026-12-01T15:00:00Z",
+    "effective_at": "2026-12-01T15:00:00Z",
+    "issuer_key_id": "coop-handover-governance-2026",
+    "case_id": "CASE-OPENING-LETTER-SUPP-2026-12",
+    "classification_rule": "exact physical item_id and sha256; same title or page number is not authorization",
+    "update_scope": "only handovers sealed after this grant's effective_at",
+    "note": "Late formal supplement; effective only for later newly sealed handovers.",
+    "authorizations": [
+      {
+        "authorization_id": "AUTH-LATE-003",
+        "logical_page_id": "LATE-ADDENDUM",
+        "item_id": "ITEM-LATE-ADDENDUM-003",
+        "item_sha256": "eed5775f2b9446901c465ca911d1b4e278bdf561446c0d5ec286114bcd5ba80b",
+        "deliverable_kind": "original-page",
+        "identity_grant_id": null
+      }
+    ]
+  },
+  "signature_b64": "nS1vu8+yegLVOGI3Lu6Uknsr7GvCAQkC1x3U3/U7p+JJFpHU0ZtjOKvPUT9cAhOV4xNj1permI8cAgyXOUv8Ag=="
+}
